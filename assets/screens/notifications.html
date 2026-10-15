@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FRA Farmer Notifications</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1c5f20",
+                        "accent-gold": "#F9A825",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#131f14",
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Public Sans', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-filled {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+<header class="sticky top-0 z-10 bg-background-light dark:bg-background-dark border-b border-primary/10 px-4 py-4">
+<div class="flex items-center justify-between max-w-xl mx-auto">
+<div class="flex items-center gap-3">
+<div class="flex h-10 w-10 items-center justify-center rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h1 class="text-xl font-bold tracking-tight">Notifications</h1>
+</div>
+<button class="text-primary text-sm font-semibold hover:bg-primary/5 px-2 py-1 rounded">
+                Mark all as read
+            </button>
+</div>
+</header>
+<main class="flex-1 max-w-xl mx-auto w-full pb-24">
+<div class="flex gap-2 p-4 overflow-x-auto no-scrollbar">
+<button class="flex h-9 shrink-0 items-center justify-center rounded-full bg-primary text-white px-5 text-sm font-medium">
+                All
+            </button>
+<button class="flex h-9 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary px-5 text-sm font-medium border border-primary/20">
+                Payment
+            </button>
+<button class="flex h-9 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary px-5 text-sm font-medium border border-primary/20">
+                Voucher
+            </button>
+<button class="flex h-9 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary px-5 text-sm font-medium border border-primary/20">
+                Logistics
+            </button>
+</div>
+<section class="px-4 py-2">
+<h2 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">Today</h2>
+<div class="space-y-3">
+<div class="flex items-start gap-4 bg-white dark:bg-slate-800 p-4 rounded-xl shadow-sm border border-primary/5">
+<div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-green-100 text-green-700">
+<span class="material-symbols-outlined !text-3xl">check_circle</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<p class="font-bold text-slate-900 dark:text-white">Payment Settled: ZMW 4,250.00</p>
+<span class="text-[10px] font-medium text-slate-400">2h ago</span>
+</div>
+<p class="text-sm text-slate-600 dark:text-slate-300 mt-1">Your maize sale payment has been successfully processed and sent to your mobile wallet.</p>
+<div class="mt-2 inline-flex items-center text-xs font-bold text-primary">
+                            View Receipt <span class="material-symbols-outlined !text-sm ml-1">chevron_right</span>
+</div>
+</div>
+</div>
+<div class="flex items-start gap-4 bg-white dark:bg-slate-800 p-4 rounded-xl shadow-sm border border-primary/5">
+<div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-accent-gold/10 text-accent-gold">
+<span class="material-symbols-outlined !text-3xl">confirmation_number</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<p class="font-bold text-slate-900 dark:text-white">New Voucher Issued</p>
+<span class="text-[10px] font-medium text-slate-400">5h ago</span>
+</div>
+<p class="text-sm text-slate-600 dark:text-slate-300 mt-1">FISP Voucher #FRA-2024-X9 has been issued for 4x50kg D-Compound Fertilizer.</p>
+<div class="mt-2 inline-flex items-center text-xs font-bold text-primary">
+                            Redeem Now <span class="material-symbols-outlined !text-sm ml-1">chevron_right</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="px-4 py-4">
+<h2 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">Upcoming</h2>
+<div class="space-y-3">
+<div class="flex items-start gap-4 bg-white dark:bg-slate-800 p-4 rounded-xl shadow-sm border border-primary/5">
+<div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-blue-100 text-blue-700">
+<span class="material-symbols-outlined !text-3xl">local_shipping</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<p class="font-bold text-slate-900 dark:text-white">Produce Collection Scheduled</p>
+<span class="text-[10px] font-medium text-slate-400">Tomorrow</span>
+</div>
+<p class="text-sm text-slate-600 dark:text-slate-300 mt-1">FRA Logistics truck is scheduled to arrive at your depot location at 09:00 AM tomorrow.</p>
+<div class="mt-2 p-2 bg-blue-50 dark:bg-blue-900/20 rounded border border-blue-100 dark:border-blue-800">
+<p class="text-xs text-blue-800 dark:text-blue-300 font-medium">Location: Central Depot A, Lusaka</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="px-4 py-4">
+<h2 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">Security</h2>
+<div class="space-y-3">
+<div class="flex items-start gap-4 bg-red-50 dark:bg-red-900/10 p-4 rounded-xl shadow-sm border border-red-100 dark:border-red-900/30">
+<div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-red-100 text-red-600">
+<span class="material-symbols-outlined !text-3xl">report</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<p class="font-bold text-red-800 dark:text-red-400">Fraud Alert: NRC Attempt</p>
+<span class="text-[10px] font-medium text-red-400">Yesterday</span>
+</div>
+<p class="text-sm text-red-700 dark:text-red-300 mt-1">A login attempt was detected using a duplicate NRC. If this wasn't you, please secure your account immediately.</p>
+<button class="mt-3 w-full py-2 bg-red-600 text-white rounded-lg text-xs font-bold">
+                            Review Security Settings
+                        </button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<nav class="fixed bottom-0 left-0 right-0 bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 px-4 pb-6 pt-2 z-20">
+<div class="flex justify-between items-center max-w-xl mx-auto">
+<a class="flex flex-col items-center gap-1 group" href="#">
+<div class="flex h-8 items-center justify-center text-slate-400 group-hover:text-primary transition-colors">
+<span class="material-symbols-outlined">dashboard</span>
+</div>
+<p class="text-[10px] font-medium text-slate-400 group-hover:text-primary">Dashboard</p>
+</a>
+<a class="flex flex-col items-center gap-1 group" href="#">
+<div class="flex h-8 items-center justify-center text-slate-400 group-hover:text-primary transition-colors">
+<span class="material-symbols-outlined">confirmation_number</span>
+</div>
+<p class="text-[10px] font-medium text-slate-400 group-hover:text-primary">Vouchers</p>
+</a>
+<a class="flex flex-col items-center gap-1 group" href="#">
+<div class="flex h-8 items-center justify-center text-slate-400 group-hover:text-primary transition-colors">
+<span class="material-symbols-outlined">payments</span>
+</div>
+<p class="text-[10px] font-medium text-slate-400 group-hover:text-primary">Payments</p>
+</a>
+<a class="flex flex-col items-center gap-1 group" href="#">
+<div class="flex h-8 items-center justify-center text-primary">
+<span class="material-symbols-outlined material-symbols-filled">notifications</span>
+</div>
+<p class="text-[10px] font-bold text-primary">Notifications</p>
+</a>
+</div>
+</nav>
+</body></html>

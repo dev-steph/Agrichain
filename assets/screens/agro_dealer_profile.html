@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FRA Agro-dealer Profile</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1b5e20",
+                        "accent": "#f9a825",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#131f14",
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Header -->
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 sticky top-0 z-10 border-b border-primary/10">
+<div class="text-primary dark:text-primary flex size-10 shrink-0 items-center justify-center cursor-pointer">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h2 class="text-primary dark:text-primary text-lg font-bold leading-tight tracking-tight flex-1 text-center">Agro-dealer Profile</h2>
+<div class="flex w-10 items-center justify-end">
+<button class="text-primary dark:text-primary p-2">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</div>
+</div>
+<!-- Profile Section -->
+<div class="flex p-6 flex-col items-center bg-white dark:bg-slate-900/50">
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-28 w-28 border-4 border-primary/20" data-alt="Professional portrait of Chansa Phiri, Zambian agro-dealer" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA8Y-2FzICekZbsChkkWKwEiU6GorkDxmEQoF0YNPkA0n3lm5dvUf3JZ-THAmotsY7dxBi7dB4O6sqE_MOcq7jpPEgvxNJpF9UwuW4mEElOAjMCK5NAwpbZsuYs3xYFmjSeuuWDJV6-tskUeQEMQWDdb3qJW2QrOmlhGzf0FTjDm0qEq7XxaOWd_Cwd3cIu5jibinANSaD8n0qQ_tJdvJuBo89OtAVetnGFT7hdi4HmjPtohVKH2TUAZuzZNz2QCKqcs4Dtaj979MI");'>
+</div>
+<div class="absolute bottom-0 right-0 bg-accent rounded-full p-1 border-2 border-white dark:border-slate-900">
+<span class="material-symbols-outlined text-white text-sm block">verified</span>
+</div>
+</div>
+<div class="mt-4 text-center">
+<h1 class="text-2xl font-bold text-slate-900 dark:text-white">Chansa Phiri</h1>
+<p class="text-primary font-semibold text-sm uppercase tracking-wider">Authorized Agro-dealer</p>
+<div class="flex items-center justify-center gap-1 mt-1">
+<span class="material-symbols-outlined text-accent text-base fill-1">stars</span>
+<span class="text-slate-500 dark:text-slate-400 text-sm font-medium">Verified Dealer ● Gold Checkmark</span>
+</div>
+</div>
+</div>
+<!-- Quick Stats -->
+<div class="grid grid-cols-3 gap-3 p-4">
+<div class="flex flex-col gap-1 rounded-xl p-4 bg-white dark:bg-slate-900 shadow-sm border border-primary/5">
+<p class="text-slate-500 dark:text-slate-400 text-[10px] font-bold uppercase tracking-tighter">Vouchers</p>
+<p class="text-primary text-xl font-bold leading-tight">412</p>
+</div>
+<div class="flex flex-col gap-1 rounded-xl p-4 bg-white dark:bg-slate-900 shadow-sm border border-primary/5">
+<p class="text-slate-500 dark:text-slate-400 text-[10px] font-bold uppercase tracking-tighter">Stock</p>
+<p class="text-primary text-xl font-bold leading-tight">85%</p>
+</div>
+<div class="flex flex-col gap-1 rounded-xl p-4 bg-white dark:bg-slate-900 shadow-sm border border-primary/5">
+<p class="text-slate-500 dark:text-slate-400 text-[10px] font-bold uppercase tracking-tighter">Avg. Proc</p>
+<p class="text-primary text-xl font-bold leading-tight">2.4m</p>
+</div>
+</div>
+<!-- Business Details -->
+<div class="px-4 py-2">
+<h3 class="text-primary text-sm font-bold uppercase tracking-widest mb-3">Business Details</h3>
+<div class="bg-white dark:bg-slate-900 rounded-xl border border-primary/5 divide-y divide-primary/5">
+<div class="p-4 flex justify-between items-center">
+<span class="text-slate-500 dark:text-slate-400 text-sm">NRC Number</span>
+<span class="font-medium text-slate-900 dark:text-white">123456/78/1</span>
+</div>
+<div class="p-4 flex justify-between items-center">
+<span class="text-slate-500 dark:text-slate-400 text-sm">Trading License</span>
+<span class="font-medium text-slate-900 dark:text-white">FRA-ZAM-2024-99</span>
+</div>
+<div class="p-4 flex justify-between items-center">
+<span class="text-slate-500 dark:text-slate-400 text-sm">Location</span>
+<div class="text-right">
+<span class="block font-medium text-slate-900 dark:text-white">Lusaka District</span>
+<span class="text-xs text-slate-400">Lusaka Province</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Inventory Summary -->
+<div class="px-4 py-6">
+<div class="flex justify-between items-center mb-3">
+<h3 class="text-primary text-sm font-bold uppercase tracking-widest">Inventory Summary</h3>
+<span class="text-xs font-semibold text-accent">Restock Alert</span>
+</div>
+<div class="space-y-4 bg-white dark:bg-slate-900 p-4 rounded-xl border border-primary/5">
+<div class="space-y-2">
+<div class="flex justify-between text-sm">
+<span class="font-medium">Fertilizer (D-Compound)</span>
+<span class="text-slate-500">120/150 Bags</span>
+</div>
+<div class="w-full bg-slate-100 dark:bg-slate-800 rounded-full h-2">
+<div class="bg-primary h-2 rounded-full" style="width: 80%"></div>
+</div>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between text-sm">
+<span class="font-medium">Maize Seeds</span>
+<span class="text-slate-500">45/200 Bags</span>
+</div>
+<div class="w-full bg-slate-100 dark:bg-slate-800 rounded-full h-2">
+<div class="bg-accent h-2 rounded-full" style="width: 22.5%"></div>
+</div>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between text-sm">
+<span class="font-medium">Soybean Seeds</span>
+<span class="text-slate-500">88/100 Bags</span>
+</div>
+<div class="w-full bg-slate-100 dark:bg-slate-800 rounded-full h-2">
+<div class="bg-primary h-2 rounded-full" style="width: 88%"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Settings Links -->
+<div class="px-4 pb-8 space-y-2">
+<h3 class="text-primary text-sm font-bold uppercase tracking-widest mb-3">Account &amp; Systems</h3>
+<div class="bg-white dark:bg-slate-900 rounded-xl border border-primary/5 overflow-hidden">
+<a class="flex items-center gap-3 p-4 hover:bg-slate-50 dark:hover:bg-slate-800 border-b border-primary/5" href="#">
+<span class="material-symbols-outlined text-primary">person_edit</span>
+<span class="flex-1 font-medium text-sm">Edit Profile</span>
+<span class="material-symbols-outlined text-slate-400 text-sm">chevron_right</span>
+</a>
+<a class="flex items-center gap-3 p-4 hover:bg-slate-50 dark:hover:bg-slate-800 border-b border-primary/5" href="#">
+<span class="material-symbols-outlined text-primary">security</span>
+<span class="flex-1 font-medium text-sm">Security &amp; Password</span>
+<span class="material-symbols-outlined text-slate-400 text-sm">chevron_right</span>
+</a>
+<a class="flex items-center gap-3 p-4 hover:bg-slate-50 dark:hover:bg-slate-800 border-b border-primary/5" href="#">
+<span class="material-symbols-outlined text-primary">receipt_long</span>
+<span class="flex-1 font-medium text-sm">Redemption History</span>
+<span class="material-symbols-outlined text-slate-400 text-sm">chevron_right</span>
+</a>
+<div class="flex items-center gap-3 p-4">
+<span class="material-symbols-outlined text-primary">sync</span>
+<span class="flex-1 font-medium text-sm">Sync Status</span>
+<span class="text-xs font-bold text-primary bg-primary/10 px-2 py-1 rounded">All Synced</span>
+</div>
+</div>
+<button class="w-full mt-6 py-4 px-6 flex items-center justify-center gap-2 text-red-600 font-bold border-2 border-red-600/10 rounded-xl hover:bg-red-50 dark:hover:bg-red-900/10">
+<span class="material-symbols-outlined">logout</span>
+                Sign Out
+            </button>
+</div>
+<!-- Spacer for Bottom Nav -->
+<div class="h-20"></div>
+<!-- Bottom Navigation -->
+<div class="fixed bottom-0 left-0 right-0 z-50 flex gap-2 border-t border-primary/10 bg-white dark:bg-slate-950 px-4 pb-6 pt-3">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">home</span>
+<p class="text-[10px] font-bold uppercase">Home</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">qr_code_scanner</span>
+<p class="text-[10px] font-bold uppercase">Scan</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">inventory_2</span>
+<p class="text-[10px] font-bold uppercase">Stock</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined fill-1">person</span>
+<p class="text-[10px] font-bold uppercase">Profile</p>
+</a>
+</div>
+</div>
+</body></html>

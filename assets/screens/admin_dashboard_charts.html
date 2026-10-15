@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FRA Zambia - Super Admin Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1c5f20",
+                        "accent": "#f9a825",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#131f14",
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Public Sans', sans-serif; }
+        .chart-gradient-line { background: linear-gradient(180deg, rgba(28, 95, 32, 0.1) 0%, rgba(28, 95, 32, 0) 100%); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen pb-24">
+<!-- Header & Profile -->
+<header class="flex items-center bg-white dark:bg-slate-900 p-4 sticky top-0 z-10 border-b border-primary/10">
+<div class="flex size-12 shrink-0 items-center">
+<div class="bg-primary/20 flex items-center justify-center rounded-full size-10 border-2 border-accent">
+<span class="material-symbols-outlined text-primary">account_balance</span>
+</div>
+</div>
+<div class="flex-1 ml-3">
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight">FRA Super Admin</h2>
+<p class="text-xs text-primary font-medium">Digital Reserve Agency of Zambia</p>
+</div>
+<div class="flex gap-2">
+<button class="flex size-10 items-center justify-center rounded-lg bg-background-light dark:bg-slate-800 text-slate-600 dark:text-slate-400">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<div class="size-10 rounded-full bg-cover bg-center border border-primary/20" data-alt="Admin user profile picture" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC7WekQIue7v_lbzlh1ERk8SSQf2y3NwHM-BwlnlsEP7ivsvE6YWOzR9d4ppponwbWKaH282bgpcpwtmrMNk3z0lSUKpH8R7NNLiSINwJAfEd_9OAcNRQvCXQksVxt0IRkQVM5vidtntYHp0FMS4AFaNDfJLaXhT-pTeGr7BXZykGwD0gRHf1Rf-l5_B8k4Z__eUA0kbcuZFpy05fpEj9VS4A1s3s0GHi9_vttrv6tcmOASZDIF3sVNXCspe2u1zLyDMsq31jrWorE')"></div>
+</div>
+</header>
+<!-- Search & Filter Bar -->
+<section class="px-4 py-4 bg-white dark:bg-slate-900 shadow-sm">
+<div class="flex flex-col gap-3">
+<label class="flex flex-col w-full">
+<div class="flex w-full items-stretch rounded-xl bg-background-light dark:bg-slate-800 h-12 border border-primary/10">
+<div class="text-primary flex items-center justify-center pl-4">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input w-full border-none bg-transparent focus:ring-0 text-base font-normal placeholder:text-slate-400" placeholder="Search farmers, vouchers, or logistics" value=""/>
+</div>
+</label>
+<div class="flex gap-2 overflow-x-auto pb-1 no-scrollbar">
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary text-white px-4 text-sm font-medium shadow-sm shadow-primary/20">
+<span>All Provinces</span>
+<span class="material-symbols-outlined text-sm">expand_more</span>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-slate-800 border border-primary/20 px-4 text-sm font-medium">
+<span>Crop Year 2024</span>
+<span class="material-symbols-outlined text-sm">calendar_month</span>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-slate-800 border border-primary/20 px-4 text-sm font-medium text-primary">
+<span class="material-symbols-outlined text-sm">verified</span>
+<span>Verified</span>
+</button>
+</div>
+</div>
+</section>
+<!-- KPI Dashboard Grid -->
+<main class="p-4 space-y-6">
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-3">
+<div class="flex flex-col gap-1 rounded-2xl p-5 bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 shadow-sm hover:shadow-md transition-all duration-300">
+<div class="size-8 rounded-lg bg-primary/10 flex items-center justify-center mb-1">
+<span class="material-symbols-outlined text-primary text-sm">groups</span>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium uppercase tracking-wider">Total Farmers</p>
+<p class="text-slate-900 dark:text-slate-100 text-xl font-bold">25,430</p>
+<p class="text-emerald-600 text-[10px] font-bold flex items-center gap-0.5">
+<span class="material-symbols-outlined text-xs">trending_up</span>+12.5%
+                </p>
+</div>
+<div class="flex flex-col gap-1 rounded-2xl p-5 bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 shadow-sm hover:shadow-md transition-all duration-300">
+<div class="size-8 rounded-lg bg-accent/10 flex items-center justify-center mb-1">
+<span class="material-symbols-outlined text-accent text-sm">payments</span>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium uppercase tracking-wider">Total Paid</p>
+<p class="text-slate-900 dark:text-slate-100 text-xl font-bold">ZMW 45.2M</p>
+<p class="text-emerald-600 text-[10px] font-bold flex items-center gap-0.5">
+<span class="material-symbols-outlined text-xs">trending_up</span>+8.2%
+                </p>
+</div>
+<div class="flex flex-col gap-1 rounded-2xl p-5 bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 shadow-sm hover:shadow-md transition-all duration-300">
+<div class="size-8 rounded-lg bg-primary/10 flex items-center justify-center mb-1">
+<span class="material-symbols-outlined text-primary text-sm">agriculture</span>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium uppercase tracking-wider">Produce</p>
+<p class="text-slate-900 dark:text-slate-100 text-xl font-bold">120k Tons</p>
+<p class="text-emerald-600 text-[10px] font-bold flex items-center gap-0.5">
+<span class="material-symbols-outlined text-xs">trending_up</span>+15.0%
+                </p>
+</div>
+<div class="flex flex-col gap-1 rounded-2xl p-5 bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 shadow-sm hover:shadow-md transition-all duration-300">
+<div class="size-8 rounded-lg bg-blue-100 flex items-center justify-center mb-1">
+<span class="material-symbols-outlined text-blue-600 text-sm">assignment_ind</span>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium uppercase tracking-wider">Active FISP</p>
+<p class="text-slate-900 dark:text-slate-100 text-xl font-bold">18,500</p>
+<p class="text-rose-600 text-[10px] font-bold flex items-center gap-0.5">
+<span class="material-symbols-outlined text-xs">trending_down</span>-5%
+                </p>
+</div>
+<div class="flex flex-col gap-1 rounded-2xl p-5 bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 shadow-sm hover:shadow-md transition-all duration-300">
+<div class="size-8 rounded-lg bg-rose-100 flex items-center justify-center mb-1">
+<span class="material-symbols-outlined text-rose-600 text-sm">pending_actions</span>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium uppercase tracking-wider">Pending Pay</p>
+<div class="flex items-end justify-between">
+<p class="text-slate-900 dark:text-slate-100 text-xl font-bold">124</p>
+<span class="text-rose-600 text-[10px] font-bold bg-rose-50 px-2 py-0.5 rounded-full">Requires Auth</span>
+</div>
+</div>
+</div>
+<!-- Charts Section -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+<!-- Line Chart: Payments -->
+<div class="bg-white dark:bg-slate-900 p-6 rounded-2xl border border-slate-100 dark:border-slate-800 shadow-sm"><div class="flex justify-between items-center mb-6">
+<h3 class="font-bold text-slate-800 dark:text-slate-200">Payments Trend</h3>
+<span class="text-[10px] font-bold text-primary bg-primary/5 px-2 py-1 rounded-full border border-primary/10 tracking-tight uppercase">ZMW (Millions)</span>
+</div>
+<div class="h-52 w-full relative group">
+<svg class="w-full h-full preserve-3d" viewbox="0 0 400 150">
+<defs>
+<lineargradient id="lineGradient" x1="0%" x2="0%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#1B5E20" stop-opacity="0.3"></stop>
+<stop offset="100%" stop-color="#1B5E20" stop-opacity="0"></stop>
+</lineargradient>
+</defs>
+<!-- Area Fill -->
+<path d="M0,130 C20,125 40,110 60,115 C80,120 100,90 120,85 C140,80 160,100 180,90 C200,80 220,60 240,65 C260,70 280,40 300,35 C320,30 340,15 360,20 C380,25 400,10 400,10 L400,150 L0,150 Z" fill="url(#lineGradient)"></path>
+<!-- Smooth Curve -->
+<path d="M0,130 C20,125 40,110 60,115 C80,120 100,90 120,85 C140,80 160,100 180,90 C200,80 220,60 240,65 C260,70 280,40 300,35 C320,30 340,15 360,20 C380,25 400,10 400,10" fill="none" stroke="#1B5E20" stroke-linecap="round" stroke-width="2.5"></path>
+<!-- Data Points -->
+<circle cx="120" cy="85" fill="#F9A825" r="4" stroke="white" stroke-width="2"></circle>
+<circle cx="240" cy="65" fill="#F9A825" r="4" stroke="white" stroke-width="2"></circle>
+<circle cx="360" cy="20" fill="#F9A825" r="4" stroke="white" stroke-width="2"></circle>
+</svg>
+<!-- Overlay Grid Lines -->
+<div class="absolute inset-0 flex flex-col justify-between pointer-events-none opacity-20">
+<div class="border-t border-slate-300 w-full"></div>
+<div class="border-t border-slate-300 w-full"></div>
+<div class="border-t border-slate-300 w-full"></div>
+<div class="border-t border-slate-300 w-full"></div>
+</div>
+</div>
+<div class="flex justify-between mt-4 text-[10px] text-slate-400 font-bold px-1">
+<span>JAN</span><span>MAR</span><span>MAY</span><span>JUL</span><span>SEP</span><span>NOV</span>
+</div></div>
+<!-- Bar Chart & Pie Chart Layout -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Bar Chart: Provinces -->
+<div class="bg-white dark:bg-slate-900 p-6 rounded-2xl border border-slate-100 dark:border-slate-800 shadow-sm"><h3 class="font-bold text-slate-800 dark:text-slate-200 mb-6 text-sm tracking-tight">Farmers Registered per Province</h3>
+<div class="space-y-4">
+<div class="group">
+<div class="flex justify-between text-[11px] font-bold text-slate-600 dark:text-slate-400 mb-1.5"><span>Lusaka</span><span class="text-primary">8,430</span></div>
+<div class="w-full bg-slate-100 dark:bg-slate-800 h-2.5 rounded-full overflow-hidden shadow-inner">
+<div class="bg-gradient-to-r from-primary to-primary/70 h-full rounded-full transition-all duration-500" style="width: 85%"></div>
+</div>
+</div>
+<div class="group">
+<div class="flex justify-between text-[11px] font-bold text-slate-600 dark:text-slate-400 mb-1.5"><span>Eastern</span><span class="text-primary">7,100</span></div>
+<div class="w-full bg-slate-100 dark:bg-slate-800 h-2.5 rounded-full overflow-hidden shadow-inner">
+<div class="bg-gradient-to-r from-primary/80 to-primary/50 h-full rounded-full" style="width: 72%"></div>
+</div>
+</div>
+<div class="group">
+<div class="flex justify-between text-[11px] font-bold text-slate-600 dark:text-slate-400 mb-1.5"><span>Southern</span><span class="text-primary">5,800</span></div>
+<div class="w-full bg-slate-100 dark:bg-slate-800 h-2.5 rounded-full overflow-hidden shadow-inner">
+<div class="bg-gradient-to-r from-primary/60 to-primary/40 h-full rounded-full" style="width: 58%"></div>
+</div>
+</div>
+<div class="group">
+<div class="flex justify-between text-[11px] font-bold text-slate-600 dark:text-slate-400 mb-1.5"><span>Central</span><span class="text-primary">4,100</span></div>
+<div class="w-full bg-slate-100 dark:bg-slate-800 h-2.5 rounded-full overflow-hidden shadow-inner">
+<div class="bg-gradient-to-r from-primary/40 to-primary/20 h-full rounded-full" style="width: 42%"></div>
+</div>
+</div>
+</div></div>
+<!-- Pie Chart: Commodity -->
+<div class="bg-white dark:bg-slate-900 p-6 rounded-2xl border border-slate-100 dark:border-slate-800 shadow-sm"><h3 class="font-bold text-slate-800 dark:text-slate-200 mb-6 text-sm tracking-tight">Produce by Commodity</h3>
+<div class="flex flex-col items-center">
+<div class="relative size-32">
+<svg class="size-full" viewbox="0 0 36 36">
+<!-- Background Ring -->
+<circle class="dark:stroke-slate-800" cx="18" cy="18" fill="none" r="15.9" stroke="#f1f5f9" stroke-width="4"></circle>
+<!-- Maize (65%) -->
+<circle cx="18" cy="18" fill="none" r="15.9" stroke="#1B5E20" stroke-dasharray="65 100" stroke-dashoffset="25" stroke-width="4"></circle>
+<!-- Soy Beans (25%) -->
+<circle cx="18" cy="18" fill="none" r="15.9" stroke="#F9A825" stroke-dasharray="25 100" stroke-dashoffset="60" stroke-width="4"></circle>
+<!-- Wheat (10%) -->
+<circle cx="18" cy="18" fill="none" r="15.9" stroke="#cbd5e1" stroke-dasharray="10 100" stroke-dashoffset="35" stroke-width="4"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Total</span>
+<span class="text-xs font-extrabold text-slate-700 dark:text-slate-200">120k T</span>
+</div>
+</div>
+<div class="mt-8 space-y-2.5 w-full">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<span class="size-2.5 rounded-full bg-primary"></span>
+<span class="text-[11px] font-semibold text-slate-600 dark:text-slate-400">Maize</span>
+</div>
+<span class="text-xs font-bold text-slate-800 dark:text-slate-200">65%</span>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<span class="size-2.5 rounded-full bg-accent"></span>
+<span class="text-[11px] font-semibold text-slate-600 dark:text-slate-400">Soy Beans</span>
+</div>
+<span class="text-xs font-bold text-slate-800 dark:text-slate-200">25%</span>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<span class="size-2.5 rounded-full bg-slate-300"></span>
+<span class="text-[11px] font-semibold text-slate-600 dark:text-slate-400">Wheat</span>
+</div>
+<span class="text-xs font-bold text-slate-800 dark:text-slate-200">10%</span>
+</div>
+</div>
+</div></div>
+</div>
+</div>
+<!-- Recent Activity Feed -->
+<div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-100 dark:border-slate-800 shadow-sm overflow-hidden">
+<div class="p-4 border-b border-primary/5 flex justify-between items-center">
+<h3 class="font-bold text-slate-800 dark:text-slate-200">Recent Agency Activity</h3>
+<button class="text-xs text-primary font-bold hover:underline">View All</button>
+</div>
+<div class="divide-y divide-primary/5">
+<div class="p-4 flex gap-4">
+<div class="size-10 shrink-0 bg-emerald-100 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-emerald-600">person_add</span>
+</div>
+<div>
+<p class="text-sm font-medium text-slate-900 dark:text-slate-100">New Farmer Registered</p>
+<p class="text-xs text-slate-500">Mubita Silumesii (Monze District) added to national database</p>
+<p class="text-[10px] text-slate-400 mt-1 uppercase font-bold">2 minutes ago</p>
+</div>
+</div>
+<div class="p-4 flex gap-4">
+<div class="size-10 shrink-0 bg-blue-100 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-blue-600">verified_user</span>
+</div>
+<div>
+<p class="text-sm font-medium text-slate-900 dark:text-slate-100">Payment Authorized</p>
+<p class="text-xs text-slate-500">ZMW 1.2M approved for Choma central logistics hub</p>
+<p class="text-[10px] text-slate-400 mt-1 uppercase font-bold">45 minutes ago</p>
+</div>
+</div>
+<div class="p-4 flex gap-4">
+<div class="size-10 shrink-0 bg-accent/20 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-accent">confirmation_number</span>
+</div>
+<div>
+<p class="text-sm font-medium text-slate-900 dark:text-slate-100">Voucher Redeemed</p>
+<p class="text-xs text-slate-500">Batch #902 fertilizer vouchers processed in Lusaka West</p>
+<p class="text-[10px] text-slate-400 mt-1 uppercase font-bold">2 hours ago</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 bg-white dark:bg-slate-900 border-t border-primary/10 px-4 pb-6 pt-2 z-20">
+<div class="flex justify-between items-center max-w-2xl mx-auto">
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+<span class="text-[10px] font-bold">Dashboard</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">groups</span>
+<span class="text-[10px] font-medium">Farmers</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">payments</span>
+<span class="text-[10px] font-medium">Payments</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">local_shipping</span>
+<span class="text-[10px] font-medium">Logistics</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">analytics</span>
+<span class="text-[10px] font-medium">Reports</span>
+</a>
+</div>
+</nav>
+</body></html>

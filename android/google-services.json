@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "323248586901",
+    "project_id": "agrochain-8a9c9",
+    "storage_bucket": "agrochain-8a9c9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:323248586901:android:38d6377d91317fa3ba9b9c",
+        "android_client_info": {
+          "package_name": "com.example.agritech_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "323248586901-0169c5pch81vjkgms97f2jbd54sdvme3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.agritech_app",
+            "certificate_hash": "810d635889c28d240bc0755848df40a13e88a212"
+          }
+        },
+        {
+          "client_id": "323248586901-467cutfjvfnfaph7mobt1r910500rgvp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZULpsp8g_X2fmua0c_1qPQ_ZIZnQJd0A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "323248586901-467cutfjvfnfaph7mobt1r910500rgvp.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "323248586901-8o1k9v29h53njepubalid6347rccujjg.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.agritechApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

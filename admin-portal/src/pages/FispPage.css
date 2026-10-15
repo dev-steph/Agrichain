@@ -1,0 +1,167 @@
+/* src/pages/FispPage.css */
+
+/* ── Tabs ────────────────────────────────────────────────────────────────── */
+.fisp-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+.fisp-tab {
+  padding: 9px 20px;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 8px;
+  background: #fff;
+  color: #475569;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s;
+  font-family: inherit;
+}
+.fisp-tab:hover { border-color: #16a34a; color: #16a34a; }
+.fisp-tab-active {
+  background: #16a34a;
+  border-color: #16a34a;
+  color: #fff;
+}
+
+/* ── Panel ───────────────────────────────────────────────────────────────── */
+.fisp-panel {
+  background: #fff;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  padding: 28px;
+  max-width: 680px;
+}
+.fisp-panel-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0 0 6px;
+}
+.fisp-panel-desc {
+  font-size: 14px;
+  color: #64748b;
+  margin: 0 0 20px;
+}
+
+/* ── Form ────────────────────────────────────────────────────────────────── */
+.fisp-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+.fisp-form-col {
+  flex-direction: column;
+}
+.fisp-form-col label {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #475569;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.fisp-input {
+  padding: 10px 14px;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+  color: #1e293b;
+  outline: none;
+  min-width: 260px;
+  flex: 1;
+  background: #fff;
+}
+.fisp-input:focus { border-color: #16a34a; }
+.fisp-error {
+  padding: 12px 16px;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  color: #dc2626;
+  font-size: 13px;
+  margin-bottom: 16px;
+}
+
+/* ── Result box ──────────────────────────────────────────────────────────── */
+.fisp-result {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  padding: 20px;
+  border-radius: 12px;
+  margin-top: 4px;
+}
+.fisp-result-ok  { background: #f0fdf4; border: 1.5px solid #bbf7d0; }
+.fisp-result-no  { background: #fef2f2; border: 1.5px solid #fecaca; }
+.fisp-result-icon { font-size: 28px; line-height: 1; }
+.fisp-result-status { font-size: 14px; font-weight: 800; letter-spacing: 0.5px; }
+.fisp-result-ok .fisp-result-status  { color: #16a34a; }
+.fisp-result-no .fisp-result-status  { color: #dc2626; }
+.fisp-result-reason { font-size: 14px; color: #475569; margin-top: 4px; }
+.fisp-result-farmer { font-size: 13px; color: #1e293b; margin-top: 8px; }
+
+/* ── Voucher card ────────────────────────────────────────────────────────── */
+.fisp-voucher-card {
+  background: linear-gradient(135deg, #064e3b 0%, #16a34a 100%);
+  border-radius: 16px;
+  padding: 24px;
+  color: #fff;
+  margin-top: 4px;
+}
+.fisp-voucher-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+.fisp-voucher-ref {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  font-family: ui-monospace, Consolas, monospace;
+}
+.fisp-voucher-meta {
+  font-size: 14px;
+  opacity: 0.8;
+  margin-top: 4px;
+  font-weight: 600;
+}
+.fisp-voucher-farmer {
+  font-size: 13px;
+  opacity: 0.75;
+  margin-top: 6px;
+}
+.fisp-qr-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+.fisp-qr-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 8px;
+  background: #fff;
+  padding: 4px;
+  display: block;
+}
+.fisp-qr-label {
+  font-size: 11px;
+  opacity: 0.7;
+  text-align: center;
+}
+.fisp-issued {
+  font-size: 12px;
+  opacity: 0.6;
+  margin-top: 16px;
+  border-top: 1px solid rgba(255,255,255,0.2);
+  padding-top: 12px;
+}

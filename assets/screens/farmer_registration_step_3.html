@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                "primary": "#1c5f20",
+                "background-light": "#f6f8f6",
+                "background-dark": "#131f14",
+              },
+              fontFamily: {
+                "display": ["Public Sans", "sans-serif"]
+              },
+              borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+            },
+          },
+        }
+    </script>
+<title>Farmer Registration - Step 3</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Top Navigation -->
+<div class="flex items-center p-4 pb-2 justify-between max-w-2xl mx-auto w-full">
+<div class="text-primary flex size-12 shrink-0 items-center justify-start cursor-pointer">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight flex-1 text-center pr-12">Farmer Registration</h2>
+</div>
+<!-- Progress Indicator -->
+<div class="flex flex-col gap-3 p-6 max-w-2xl mx-auto w-full">
+<div class="flex gap-6 justify-between items-end">
+<div>
+<p class="text-primary text-xs font-bold uppercase tracking-wider mb-1">Final Step</p>
+<p class="text-slate-900 dark:text-slate-100 text-xl font-bold leading-normal">Payment Details</p>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium leading-normal">Step 3 of 3</p>
+</div>
+<div class="rounded-full bg-primary/20 h-2.5 w-full overflow-hidden">
+<div class="h-full rounded-full bg-primary" style="width: 100%;"></div>
+</div>
+</div>
+<!-- Form Section -->
+<div class="flex flex-col gap-4 p-6 max-w-2xl mx-auto w-full">
+<div class="grid grid-cols-1 gap-6">
+<!-- Bank Name -->
+<div class="flex flex-col gap-2">
+<label class="text-slate-700 dark:text-slate-300 text-sm font-semibold">Bank Name</label>
+<div class="relative">
+<input class="form-input flex w-full rounded-xl border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 focus:border-primary focus:ring-1 focus:ring-primary h-14 px-4 text-base transition-all" placeholder="e.g. Zanaco, ABSA, FNB" type="text"/>
+</div>
+</div>
+<!-- Account Number -->
+<div class="flex flex-col gap-2">
+<label class="text-slate-700 dark:text-slate-300 text-sm font-semibold">Bank Account Number</label>
+<input class="form-input flex w-full rounded-xl border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 focus:border-primary focus:ring-1 focus:ring-primary h-14 px-4 text-base transition-all" placeholder="Enter account number" type="text"/>
+</div>
+<div class="py-2 flex items-center gap-4">
+<div class="h-[1px] flex-1 bg-slate-200 dark:bg-slate-800"></div>
+<span class="text-slate-400 text-xs font-bold uppercase">Or Mobile Money</span>
+<div class="h-[1px] flex-1 bg-slate-200 dark:bg-slate-800"></div>
+</div>
+<!-- MM Provider -->
+<div class="flex flex-col gap-2">
+<label class="text-slate-700 dark:text-slate-300 text-sm font-semibold">Mobile Money Provider</label>
+<div class="relative">
+<select class="form-select flex w-full rounded-xl border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 focus:border-primary focus:ring-1 focus:ring-primary h-14 px-4 text-base appearance-none transition-all">
+<option disabled="" selected="" value="">Select Provider</option>
+<option value="mtn">MTN Mobile Money</option>
+<option value="airtel">Airtel Money</option>
+<option value="zamtel">Zamtel Kwacha</option>
+</select>
+<div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-4 text-primary">
+<span class="material-symbols-outlined">expand_more</span>
+</div>
+</div>
+</div>
+<!-- MM Number -->
+<div class="flex flex-col gap-2">
+<label class="text-slate-700 dark:text-slate-300 text-sm font-semibold">Mobile Money Number</label>
+<div class="relative flex items-center">
+<span class="absolute left-4 text-slate-400 font-medium">+260</span>
+<input class="form-input flex w-full rounded-xl border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 focus:border-primary focus:ring-1 focus:ring-primary h-14 pl-16 pr-4 text-base transition-all" placeholder="977 000000" type="tel"/>
+</div>
+</div>
+</div>
+<!-- Submit Button -->
+<div class="mt-8 mb-12">
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-xl shadow-lg shadow-primary/20 flex items-center justify-center gap-2 transition-transform active:scale-95">
+<span>Submit Registration</span>
+<span class="material-symbols-outlined text-xl">check_circle</span>
+</button>
+<p class="mt-4 text-center text-slate-500 text-xs">
+                    By submitting, you agree to our Terms of Service for Farmer Payouts.
+                </p>
+</div>
+</div>
+<!-- Success Snackbar Hint -->
+<div class="fixed bottom-6 left-1/2 -translate-x-1/2 w-[calc(100%-3rem)] max-w-md">
+<div class="bg-slate-900 text-white p-4 rounded-xl shadow-2xl flex items-center justify-between gap-4 border border-white/10">
+<div class="flex items-center gap-3">
+<div class="bg-primary size-8 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-sm">done</span>
+</div>
+<p class="text-sm font-medium">Farmer registered successfully!</p>
+</div>
+<button class="text-primary text-xs font-bold uppercase tracking-wider px-2">Undo</button>
+</div>
+</div>
+</div>
+</body></html>

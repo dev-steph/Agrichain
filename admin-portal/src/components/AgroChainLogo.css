@@ -1,0 +1,66 @@
+.agro-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.agro-logo-text {
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+/* Sidebar — gold circle + green icon on dark background (matches app splash) */
+.agro-logo-sidebar .agro-logo-mark {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #F9A825;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.agro-logo-sidebar .agro-logo-mark .material-symbols-outlined {
+  font-size: 22px;
+  color: #1B5E20;
+}
+
+.agro-logo-sidebar .agro-logo-text {
+  font-size: 18px;
+  color: #fff;
+}
+
+/* Login — larger splash-style mark */
+.agro-logo-login {
+  justify-content: center;
+  margin-bottom: 32px;
+}
+
+.agro-logo-login .agro-logo-mark-wrap {
+  position: relative;
+  padding: 6px;
+  border-radius: 50%;
+  background: rgba(249, 168, 37, 0.12);
+  border: 1px solid rgba(249, 168, 37, 0.25);
+}
+
+.agro-logo-login .agro-logo-mark {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #F9A825;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.agro-logo-login .agro-logo-mark .material-symbols-outlined {
+  font-size: 32px;
+  color: #1B5E20;
+}
+
+.agro-logo-login .agro-logo-text {
+  font-size: 22px;
+  color: #1B5E20;
+}

@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Logistics Pipeline - FRA Super Admin</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1c5f20",
+                        "secondary": "#FFB81C",
+                        "background-light": "#f8fafc",
+                        "background-dark": "#0f172a",
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "0.75rem", "xl": "1rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Public Sans', sans-serif;
+        }
+        .kanban-column {
+            min-width: 320px;
+            max-width: 320px;
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            height: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 10px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display min-h-screen flex flex-col">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-30 bg-white dark:bg-background-dark border-b border-primary/10 px-4 py-3 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<button class="p-2 hover:bg-primary/10 rounded-full transition-colors">
+<span class="material-symbols-outlined text-primary">arrow_back</span>
+</button>
+<h1 class="text-xl font-bold text-primary">Logistics Pipeline</h1>
+</div>
+<div class="flex items-center gap-2">
+<button class="p-2 hover:bg-primary/10 rounded-full transition-colors">
+<span class="material-symbols-outlined text-slate-600 dark:text-slate-400">notifications</span>
+</button>
+<div class="w-8 h-8 rounded-full bg-primary/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-sm">person</span>
+</div>
+</div>
+</header>
+<!-- Search & Filter Bar -->
+<div class="bg-white dark:bg-background-dark px-4 py-3 border-b border-primary/5">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row gap-3">
+<div class="relative flex-1">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-primary/60">search</span>
+<input class="w-full pl-10 pr-4 py-2 bg-primary/5 border-none rounded-lg focus:ring-2 focus:ring-primary/50 text-sm" placeholder="Search by Province or District" type="text"/>
+</div>
+<div class="flex gap-2 overflow-x-auto pb-1 md:pb-0 custom-scrollbar">
+<button class="flex items-center gap-2 px-3 py-2 bg-primary/10 text-primary rounded-lg text-sm font-medium whitespace-nowrap">
+<span class="material-symbols-outlined text-sm">filter_list</span>
+                    All Commodities
+                </button>
+<button class="flex items-center gap-2 px-3 py-2 bg-primary/10 text-primary rounded-lg text-sm font-medium whitespace-nowrap">
+<span class="material-symbols-outlined text-sm">calendar_month</span>
+                    Date Range
+                </button>
+</div>
+</div>
+</div>
+<!-- Kanban Board Content -->
+<main class="flex-1 overflow-x-auto custom-scrollbar p-4 flex gap-4 items-start bg-slate-50/50 gap-6">
+<!-- Column 1: Scheduled -->
+<section class="kanban-column flex flex-col gap-4">
+<div class="flex items-center justify-between px-1"><div class="flex items-center gap-3">
+<div class="w-2 h-6 rounded-full bg-blue-500"></div>
+<h2 class="font-bold text-lg text-slate-800 dark:text-slate-100 uppercase tracking-wider text-sm">Scheduled</h2>
+<span class="bg-blue-100 text-blue-700 px-2.5 py-0.5 rounded-full text-xs font-black">12</span>
+</div>
+<button class="p-1 hover:bg-slate-200 rounded-md transition-colors">
+<span class="material-symbols-outlined text-slate-400">more_horiz</span>
+</button></div>
+<div class="flex flex-col gap-3">
+<!-- Card 1 -->
+<div class="bg-white dark:bg-slate-800 p-5 rounded-xl border-t-4 border-blue-500 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all cursor-pointer"><div class="flex justify-between items-start mb-3">
+<div class="flex flex-col gap-1">
+<span class="text-[10px] font-bold text-blue-600 bg-blue-50 px-2 py-0.5 rounded-sm uppercase tracking-tight">#B-9021</span>
+<span class="flex items-center gap-1 text-[10px] font-bold text-red-600 uppercase">
+<span class="w-1.5 h-1.5 rounded-full bg-red-600 animate-pulse"></span> High Priority
+        </span>
+</div>
+<span class="text-[10px] font-medium text-slate-400 flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">schedule</span> 2h ago
+    </span>
+</div>
+<h3 class="font-bold text-slate-900 dark:text-slate-100 text-base">Chanda Mumba</h3>
+<div class="mt-3 space-y-2 pb-4 border-b border-slate-100 dark:border-slate-700">
+<div class="flex items-center justify-between text-sm">
+<div class="flex items-center gap-2 text-slate-600 dark:text-slate-400">
+<span class="material-symbols-outlined text-lg text-secondary">grass</span>
+<span>Maize</span>
+</div>
+<span class="font-semibold text-slate-800">50.5 T</span>
+</div>
+</div>
+<div class="mt-4 flex gap-2">
+<button class="flex-1 text-xs font-bold py-2.5 rounded-lg border border-slate-200 text-slate-700 hover:bg-slate-50 transition-colors">Details</button>
+<button class="flex-1 text-xs font-bold py-2.5 rounded-lg bg-primary text-white hover:shadow-lg hover:shadow-primary/20 transition-all">Update</button>
+</div></div>
+<!-- Card 2 -->
+<div class="bg-white dark:bg-slate-800 p-4 rounded-xl border-l-4 border-blue-500 shadow-sm">
+<div class="flex justify-between items-start mb-2">
+<span class="text-xs font-bold text-blue-600 bg-blue-50 px-2 py-0.5 rounded">#B-8842</span>
+<span class="text-xs text-slate-400">5h ago</span>
+</div>
+<h3 class="font-bold text-slate-800 dark:text-slate-100">Banda Logistics</h3>
+<div class="mt-3 space-y-2">
+<div class="flex items-center gap-2 text-sm text-slate-600 dark:text-slate-400">
+<span class="material-symbols-outlined text-xs">agriculture</span>
+<span>Soy Beans</span>
+</div>
+<div class="flex items-center gap-2 text-sm text-slate-600 dark:text-slate-400">
+<span class="material-symbols-outlined text-xs">weight</span>
+<span>22.0 tons</span>
+</div>
+</div>
+<div class="mt-4 flex gap-2">
+<button class="flex-1 text-xs font-bold py-2 rounded-lg bg-primary/5 text-primary">View Details</button>
+<button class="flex-1 text-xs font-bold py-2 rounded-lg bg-primary text-white">Update</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Column 2: Collected -->
+<section class="kanban-column flex flex-col gap-4">
+<div class="flex items-center justify-between px-1"><div class="flex items-center gap-3">
+<div class="w-2 h-6 rounded-full bg-orange-500"></div>
+<h2 class="font-bold text-lg text-slate-800 dark:text-slate-100 uppercase tracking-wider text-sm">Collected</h2>
+<span class="bg-orange-100 text-orange-700 px-2.5 py-0.5 rounded-full text-xs font-black">8</span>
+</div>
+<button class="p-1 hover:bg-slate-200 rounded-md transition-colors">
+<span class="material-symbols-outlined text-slate-400">more_horiz</span>
+</button></div>
+<div class="flex flex-col gap-3">
+<div class="bg-white dark:bg-slate-800 p-4 rounded-xl border-l-4 border-orange-500 shadow-sm hover:shadow-md transition-shadow"><div class="flex justify-between items-start mb-3">
+<div class="flex flex-col gap-1">
+<span class="text-[10px] font-bold text-orange-600 bg-orange-50 px-2 py-0.5 rounded-sm uppercase tracking-tight">#B-9015</span>
+<span class="flex items-center gap-1 text-[10px] font-bold text-secondary uppercase">
+             Medium Priority
+        </span>
+</div>
+<span class="text-[10px] font-medium text-slate-400 flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">local_shipping</span> In Transit
+    </span>
+</div>
+<h3 class="font-bold text-slate-900 dark:text-slate-100 text-base">John Phiri</h3>
+<div class="mt-3 space-y-2 pb-4 border-b border-slate-100 dark:border-slate-700">
+<div class="flex items-center justify-between text-sm">
+<div class="flex items-center gap-2 text-slate-600 dark:text-slate-400">
+<span class="material-symbols-outlined text-lg text-orange-500">conveyor_belt</span>
+<span>Fertilizer</span>
+</div>
+<span class="font-semibold text-slate-800">45.2 T</span>
+</div>
+<div class="flex items-center gap-2 text-[11px] text-slate-500">
+<span class="material-symbols-outlined text-xs">tag</span>
+<span>Truck #ZM-204</span>
+</div>
+</div>
+<div class="mt-4 flex gap-2">
+<button class="flex-1 text-xs font-bold py-2.5 rounded-lg border border-slate-200 text-slate-700 hover:bg-slate-50 transition-colors">Details</button>
+<button class="flex-1 text-xs font-bold py-2.5 rounded-lg bg-primary text-white hover:shadow-lg hover:shadow-primary/20 transition-all">Update</button>
+</div></div>
+</div>
+</section>
+<!-- Column 3: Graded -->
+<section class="kanban-column flex flex-col gap-4">
+<div class="flex items-center justify-between px-1">
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-green-500"></div>
+<h2 class="font-bold text-slate-700 dark:text-slate-200">Graded</h2>
+<span class="bg-green-100 text-green-700 px-2 py-0.5 rounded-full text-xs font-bold">5</span>
+</div>
+<span class="material-symbols-outlined text-slate-400 cursor-pointer">more_vert</span>
+</div>
+<div class="flex flex-col gap-3">
+<div class="bg-white dark:bg-slate-800 p-4 rounded-xl border-l-4 border-green-500 shadow-sm hover:shadow-md transition-shadow">
+<div class="flex justify-between items-start mb-2">
+<span class="text-xs font-bold text-green-600 bg-green-50 px-2 py-0.5 rounded">#B-7729</span>
+<span class="flex items-center gap-1 text-xs font-bold text-green-700">
+<span class="material-symbols-outlined text-xs">verified</span> Grade A
+                        </span>
+</div>
+<h3 class="font-bold text-slate-800 dark:text-slate-100">Kabwe Central Hub</h3>
+<div class="mt-3 space-y-2">
+<div class="flex items-center justify-between text-sm">
+<span class="text-slate-600 dark:text-slate-400">Commodity</span>
+<span class="font-medium text-slate-800 dark:text-slate-100">Sunflower</span>
+</div>
+<div class="flex items-center justify-between text-sm">
+<span class="text-slate-600 dark:text-slate-400">Farmer</span>
+<span class="font-medium text-slate-800 dark:text-slate-100">Miriam Zulu</span>
+</div>
+<div class="flex items-center justify-between text-sm">
+<span class="text-slate-600 dark:text-slate-400">Net Weight</span>
+<span class="font-medium text-slate-800 dark:text-slate-100">12.8 tons</span>
+</div>
+</div>
+<div class="mt-4 flex gap-2">
+<button class="flex-1 text-xs font-bold py-2 rounded-lg bg-primary/5 text-primary">View Details</button>
+<button class="flex-1 text-xs font-bold py-2 rounded-lg bg-primary text-white">Update</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Column 4: In Storage -->
+<section class="kanban-column flex flex-col gap-4">
+<div class="flex items-center justify-between px-1">
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-primary"></div>
+<h2 class="font-bold text-slate-700 dark:text-slate-200">In Storage</h2>
+<span class="bg-primary/20 text-primary px-2 py-0.5 rounded-full text-xs font-bold">24</span>
+</div>
+<span class="material-symbols-outlined text-slate-400 cursor-pointer">more_vert</span>
+</div>
+<div class="flex flex-col gap-3">
+<div class="bg-white dark:bg-slate-800 p-4 rounded-xl border-l-4 border-primary shadow-sm hover:shadow-md transition-shadow">
+<div class="flex justify-between items-start mb-2">
+<span class="text-xs font-bold text-primary bg-primary/10 px-2 py-0.5 rounded">#B-6500</span>
+<span class="text-xs font-bold text-slate-500">Silo 4B</span>
+</div>
+<h3 class="font-bold text-slate-800 dark:text-slate-100">Lusaka Main Depot</h3>
+<div class="mt-3 space-y-2">
+<div class="flex items-center gap-2 text-sm text-slate-600 dark:text-slate-400">
+<span class="material-symbols-outlined text-xs">agriculture</span>
+<span>Maize (Grade A)</span>
+</div>
+<div class="flex items-center gap-2 text-sm text-slate-600 dark:text-slate-400">
+<span class="material-symbols-outlined text-xs">inventory_2</span>
+<span>800.0 tons total</span>
+</div>
+</div>
+<div class="mt-4 flex gap-2">
+<button class="flex-1 text-xs font-bold py-2 rounded-lg bg-primary/5 text-primary">View Details</button>
+<button class="flex-1 text-xs font-bold py-2 rounded-lg bg-primary text-white">Update</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Add New Column Placeholder -->
+<button class="kanban-column flex items-center justify-center border-2 border-dashed border-primary/20 rounded-xl py-6 hover:bg-primary/5 transition-colors group">
+<div class="flex flex-col items-center gap-1">
+<span class="material-symbols-outlined text-primary/40 group-hover:text-primary">add_circle</span>
+<span class="text-sm font-medium text-primary/40 group-hover:text-primary">New Column</span>
+</div>
+</button>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="sticky bottom-0 bg-white dark:bg-background-dark border-t border-primary/10 px-4 pb-3 pt-2">
+<div class="max-w-7xl mx-auto flex justify-around items-center">
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="text-[10px] font-medium leading-none">Dashboard</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">group</span>
+<span class="text-[10px] font-medium leading-none">Farmers</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">payments</span>
+<span class="text-[10px] font-medium leading-none">Payments</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined font-bold" style="font-variation-settings: 'FILL' 1">local_shipping</span>
+<span class="text-[10px] font-bold leading-none">Logistics</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">description</span>
+<span class="text-[10px] font-medium leading-none">Reports</span>
+</a>
+</div>
+</nav>
+</body></html>

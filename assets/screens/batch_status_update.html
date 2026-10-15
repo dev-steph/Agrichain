@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1c5f20",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#131f14",
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<title>Batch Status Update - FRA</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased">
+<div class="relative flex min-h-screen w-full flex-col max-w-md mx-auto bg-background-light dark:bg-background-dark pb-10">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-primary/10">
+<div class="flex items-center p-4 justify-between">
+<div class="text-primary flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-primary/10 cursor-pointer">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<div class="flex flex-col items-center flex-1">
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight">Update Batch #B-9021</h2>
+</div>
+<div class="flex w-12 items-center justify-end">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-primary text-[18px] animate-pulse">sync</span>
+</div>
+</div>
+</div>
+<div class="bg-primary/10 py-1.5">
+<p class="text-primary text-xs font-bold tracking-wider uppercase text-center">Status: In Progress</p>
+</div>
+</header>
+<main class="flex flex-col gap-6 p-4">
+<!-- Progress Tracker -->
+<section class="bg-white dark:bg-slate-900/50 p-5 rounded-xl border border-primary/5 shadow-sm">
+<div class="grid grid-cols-[40px_1fr] gap-x-3">
+<!-- Step 1: Scheduled -->
+<div class="flex flex-col items-center gap-1">
+<div class="text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[28px]">check_circle</span>
+</div>
+<div class="w-[2px] bg-primary h-6"></div>
+</div>
+<div class="flex flex-1 flex-col pb-4">
+<p class="text-slate-900 dark:text-slate-100 text-sm font-bold">Scheduled</p>
+<p class="text-primary/70 text-xs">Completed - Oct 24</p>
+</div>
+<!-- Step 2: Collected (Active) -->
+<div class="flex flex-col items-center gap-1">
+<div class="text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[28px]">radio_button_checked</span>
+</div>
+<div class="w-[2px] bg-slate-200 dark:bg-slate-700 h-6"></div>
+</div>
+<div class="flex flex-1 flex-col pb-4">
+<p class="text-slate-900 dark:text-slate-100 text-sm font-bold">Collected</p>
+<p class="text-primary text-xs font-medium">Active Stage</p>
+</div>
+<!-- Step 3: Graded -->
+<div class="flex flex-col items-center gap-1">
+<div class="text-slate-300 dark:text-slate-600 flex items-center justify-center">
+<span class="material-symbols-outlined text-[28px]">radio_button_unchecked</span>
+</div>
+<div class="w-[2px] bg-slate-200 dark:bg-slate-700 h-6"></div>
+</div>
+<div class="flex flex-1 flex-col pb-4">
+<p class="text-slate-400 dark:text-slate-500 text-sm font-medium">Grading</p>
+<p class="text-slate-400 dark:text-slate-500 text-xs">Pending</p>
+</div>
+<!-- Step 4: In Storage -->
+<div class="flex flex-col items-center gap-1">
+<div class="text-slate-300 dark:text-slate-600 flex items-center justify-center">
+<span class="material-symbols-outlined text-[28px]">radio_button_unchecked</span>
+</div>
+</div>
+<div class="flex flex-1 flex-col">
+<p class="text-slate-400 dark:text-slate-500 text-sm font-medium">In Storage</p>
+<p class="text-slate-400 dark:text-slate-500 text-xs">Pending</p>
+</div>
+</div>
+</section>
+<!-- Collect Produce Section -->
+<section class="flex flex-col gap-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">local_shipping</span>
+<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold">Collect Produce</h3>
+</div>
+<div class="bg-white dark:bg-slate-900/50 p-4 rounded-xl border border-primary/5 flex flex-col gap-4 shadow-sm">
+<!-- GPS Indicator -->
+<div class="flex items-center justify-between p-3 bg-primary/5 rounded-lg border border-primary/10">
+<div class="flex items-center gap-3">
+<div class="bg-primary text-white p-2 rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">location_on</span>
+</div>
+<div class="flex flex-col">
+<p class="text-xs font-bold text-slate-700 dark:text-slate-300">GPS Location Captured</p>
+<p class="text-[10px] font-mono text-primary">LAT: -15.3875 | LON: 28.3228</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-primary">check_circle</span>
+</div>
+<!-- Verified Weight Input -->
+<div class="flex flex-col gap-1.5">
+<label class="text-sm font-bold text-slate-700 dark:text-slate-300">Verified Weight (kg)</label>
+<div class="relative">
+<input class="w-full bg-background-light dark:bg-slate-800 border-slate-200 dark:border-slate-700 rounded-lg p-3 focus:ring-2 focus:ring-primary focus:border-transparent outline-none text-slate-900 dark:text-slate-100" placeholder="0.00" type="number"/>
+<span class="absolute right-4 top-1/2 -translate-y-1/2 text-slate-400 font-medium">kg</span>
+</div>
+</div>
+<!-- Photo Upload -->
+<div class="flex flex-col gap-1.5">
+<label class="text-sm font-bold text-slate-700 dark:text-slate-300">Quality Proof / Receipt</label>
+<div class="border-2 border-dashed border-primary/20 bg-primary/5 rounded-lg p-6 flex flex-col items-center justify-center gap-2 cursor-pointer hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-primary text-3xl">add_a_photo</span>
+<p class="text-xs text-slate-500 font-medium">Tap to capture or upload image</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Grading Section -->
+<section class="flex flex-col gap-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">verified</span>
+<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold">Grading Assessment</h3>
+</div>
+<div class="bg-white dark:bg-slate-900/50 p-4 rounded-xl border border-primary/5 shadow-sm">
+<div class="flex flex-col gap-1.5">
+<label class="text-sm font-bold text-slate-700 dark:text-slate-300">Produce Grade</label>
+<select class="w-full bg-background-light dark:bg-slate-800 border-slate-200 dark:border-slate-700 rounded-lg p-3 focus:ring-2 focus:ring-primary focus:border-transparent outline-none text-slate-900 dark:text-slate-100 appearance-none">
+<option disabled="" selected="" value="">Select quality grade</option>
+<option value="a">Grade A - Premium Export</option>
+<option value="b">Grade B - Standard Reserve</option>
+<option value="c">Grade C - Local Processing</option>
+<option value="r">Rejected - Below Standard</option>
+</select>
+</div>
+</div>
+</section>
+<!-- Notes Section -->
+<section class="flex flex-col gap-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">description</span>
+<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold">Additional Notes</h3>
+</div>
+<div class="bg-white dark:bg-slate-900/50 p-4 rounded-xl border border-primary/5 shadow-sm">
+<textarea class="w-full bg-background-light dark:bg-slate-800 border-slate-200 dark:border-slate-700 rounded-lg p-3 focus:ring-2 focus:ring-primary focus:border-transparent outline-none text-slate-900 dark:text-slate-100 text-sm" placeholder="Enter any observation or discrepancies..." rows="3"></textarea>
+</div>
+</section>
+<!-- Bottom Button -->
+<div class="mt-4">
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-xl shadow-lg shadow-primary/20 flex items-center justify-center gap-2 transition-transform active:scale-[0.98]">
+<span class="material-symbols-outlined">cloud_upload</span>
+                    Update Batch Status
+                </button>
+<p class="text-center text-[10px] text-slate-400 mt-3 font-medium uppercase tracking-widest">Digital FRA System • V 2.4.0</p>
+</div>
+</main>
+</div>
+</body></html>

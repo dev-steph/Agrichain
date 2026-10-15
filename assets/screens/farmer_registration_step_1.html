@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1c5f20",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#131f14",
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<title>FRA Farmer Registration</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-50 bg-background-light dark:bg-background-dark border-b border-primary/10">
+<div class="flex items-center p-4 justify-between max-w-xl mx-auto">
+<button class="text-primary hover:bg-primary/10 p-2 rounded-full transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="text-lg font-bold leading-tight tracking-tight flex-1 text-center pr-10">Farmer Registration</h1>
+</div>
+</header>
+<main class="max-w-xl mx-auto pb-24">
+<!-- Progress Bar -->
+<div class="flex flex-col gap-3 p-4 bg-white dark:bg-primary/5 mb-4 shadow-sm">
+<div class="flex gap-6 justify-between items-center">
+<p class="text-primary text-base font-semibold">Step 1: Personal Details</p>
+<p class="text-slate-500 text-sm font-medium">1 of 3</p>
+</div>
+<div class="rounded-full bg-primary/20 h-2 w-full overflow-hidden">
+<div class="h-full bg-primary rounded-full transition-all duration-300" style="width: 33%;"></div>
+</div>
+</div>
+<!-- Form Fields -->
+<form class="flex flex-col gap-5 px-4">
+<!-- Full Name -->
+<div class="flex flex-col gap-2">
+<label class="text-sm font-semibold text-slate-700 dark:text-slate-300">Full Name</label>
+<div class="relative">
+<input class="w-full rounded-lg border-primary/20 bg-white dark:bg-background-dark focus:ring-primary focus:border-primary h-12 px-4 text-base" placeholder="Enter full legal name" type="text"/>
+</div>
+</div>
+<!-- NRC Number -->
+<div class="flex flex-col gap-2">
+<label class="text-sm font-semibold text-slate-700 dark:text-slate-300">NRC Number</label>
+<input class="w-full rounded-lg border-primary/20 bg-white dark:bg-background-dark focus:ring-primary focus:border-primary h-12 px-4 text-base" placeholder="000000/00/0" type="text"/>
+<p class="text-[10px] text-slate-500 px-1">Format: 6 digits / 2 digits / 1 digit</p>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<!-- Date of Birth -->
+<div class="flex flex-col gap-2">
+<label class="text-sm font-semibold text-slate-700 dark:text-slate-300">Date of Birth</label>
+<div class="relative flex items-center">
+<input class="w-full rounded-lg border-primary/20 bg-white dark:bg-background-dark focus:ring-primary focus:border-primary h-12 px-4 text-base" type="date"/>
+</div>
+</div>
+<!-- Gender -->
+<div class="flex flex-col gap-2">
+<label class="text-sm font-semibold text-slate-700 dark:text-slate-300">Gender</label>
+<select class="w-full rounded-lg border-primary/20 bg-white dark:bg-background-dark focus:ring-primary focus:border-primary h-12 px-4 text-base appearance-none">
+<option disabled="" selected="" value="">Select</option>
+<option value="male">Male</option>
+<option value="female">Female</option>
+<option value="other">Other</option>
+</select>
+</div>
+</div>
+<!-- Phone Number -->
+<div class="flex flex-col gap-2">
+<label class="text-sm font-semibold text-slate-700 dark:text-slate-300">Phone Number</label>
+<div class="flex">
+<span class="inline-flex items-center px-3 rounded-l-lg border border-r-0 border-primary/20 bg-primary/5 text-slate-500 text-sm font-medium">
+                        +260
+                    </span>
+<input class="flex-1 rounded-r-lg border-primary/20 bg-white dark:bg-background-dark focus:ring-primary focus:border-primary h-12 px-4 text-base" placeholder="9XX XXX XXX" type="tel"/>
+</div>
+</div>
+<!-- GPS Capture Section -->
+<div class="mt-4 p-4 rounded-xl border border-primary/10 bg-white dark:bg-primary/5 flex flex-col gap-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">location_on</span>
+<h3 class="font-bold text-slate-800 dark:text-slate-200">Farm Location</h3>
+</div>
+<div class="relative w-full h-40 rounded-lg overflow-hidden bg-slate-200 border border-primary/10">
+<img alt="Satellite view of farmland for GPS tagging" class="w-full h-full object-cover opacity-60" data-alt="Top down satellite view of green farmland with map markers" data-location="Lusaka, Zambia" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTi2wExd2niwX9BK-xP_lgTk3pUxndMAp2vT3BASxWid-6WY2QlSVmG0-BiMzita_ATdDqTJnpIqIEw0hS6KmJTj-l_j6TtwBjxBPuSqf-2Y6bhv-Y5woW5ywoLqGd-XuUovhdfki-0OuaL7rr0SpjJ-zR6cWg3itQBElHAVSZSrpKgOZAOY-5OS51PlDZCC-4mCfEHVG085AbOuVQUvIa7Q0uMuZloFnv5bsqS384iss0g9ofNyErM-qR6uUprqgPJBN2u73JNic"/>
+<div class="absolute inset-0 flex flex-col items-center justify-center bg-primary/5">
+<div class="bg-white/90 dark:bg-background-dark/90 px-3 py-2 rounded-lg shadow-sm border border-primary/20 text-center">
+<p class="text-[10px] uppercase tracking-wider text-slate-500 font-bold">Current Coordinates</p>
+<p class="text-xs font-mono font-bold text-primary">--.------, --.------</p>
+</div>
+</div>
+</div>
+<button class="w-full flex items-center justify-center gap-2 py-3 px-4 bg-primary/10 hover:bg-primary/20 text-primary font-bold rounded-lg transition-all border border-primary/20" type="button">
+<span class="material-symbols-outlined text-lg">my_location</span>
+                    Capture Current GPS
+                </button>
+<p class="text-[10px] text-center text-slate-500 italic">Accuracy: Pending capture...</p>
+</div>
+</form>
+</main>
+<!-- Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 bg-white dark:bg-background-dark border-t border-primary/10 p-4 shadow-[0_-4px_12px_rgba(0,0,0,0.05)]">
+<div class="max-w-xl mx-auto flex gap-4">
+<button class="flex-1 py-4 px-6 bg-primary text-white font-bold rounded-xl shadow-lg shadow-primary/20 hover:bg-primary/90 active:scale-95 transition-all flex items-center justify-center gap-2">
+                Continue to Land Info
+                <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</nav>
+</body></html>

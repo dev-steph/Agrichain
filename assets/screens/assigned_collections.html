@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Assigned Collections - Transporter App</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1c5f20",
+                        "accent": "#F9A825",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#131f14",
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Public Sans', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .fill-icon {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased font-display">
+<div class="relative flex h-screen w-full flex-col overflow-hidden max-w-md mx-auto shadow-2xl bg-background-light">
+<!-- Header -->
+<header class="flex items-center justify-between px-4 pt-6 pb-2 bg-background-light border-b border-primary/10">
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-full bg-primary/10 flex items-center justify-center overflow-hidden border-2 border-primary/20">
+<img alt="Transporter Avatar" class="w-full h-full object-cover" data-alt="Close-up portrait of a smiling African man" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4MBCC2Nl-bOJHGQ1FICm4ifPP3FR3uTgZ2afqt5Y9115ikhccV9MzigCYaQnA5lTaEP7IeyZ2dOGSjehPd7_cas4UxSum9kSdBHXQe4F7jcXaSvxeiGQpyHPiiHo6Ijg6XQvtUh2TYstmqzgGQGn1MmSd-m3sKQlIEtW8Ao2hll3gMxu2RT7kIVWblkddjL_BjyJxuXUIaeqBvPybdrLNEM2Dp_so7YIZZTI-29PLmKDyXT-F6YKtRhmpNfvz5TnIOj3wIZZj7_4"/>
+</div>
+<div>
+<h1 class="text-lg font-bold leading-tight text-primary">Assigned Collections</h1>
+<p class="text-xs text-slate-500 font-medium">4 active tasks today</p>
+</div>
+</div>
+<button class="relative p-2 text-primary hover:bg-primary/5 rounded-full transition-colors">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-2 right-2 size-2 bg-accent rounded-full border-2 border-background-light"></span>
+</button>
+</header>
+<!-- Search and Filters -->
+<div class="px-4 py-4 space-y-3 bg-white shadow-sm">
+<div class="flex gap-2">
+<div class="flex-1 relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-sm">search</span>
+<input class="w-full bg-slate-50 border-slate-200 rounded-lg py-2 pl-10 pr-4 text-sm focus:ring-primary focus:border-primary" placeholder="Batch ID or Farmer Name" type="text"/>
+</div>
+<button class="bg-primary text-white p-2 rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined">tune</span>
+</button>
+</div>
+<div class="flex gap-2 overflow-x-auto no-scrollbar pb-1">
+<button class="flex h-8 shrink-0 items-center justify-center gap-x-1 rounded-full bg-primary text-white px-4 text-xs font-medium">
+                    All Districts
+                </button>
+<button class="flex h-8 shrink-0 items-center justify-center gap-x-1 rounded-full bg-primary/10 text-primary px-4 text-xs font-medium">
+                    Central
+                    <span class="material-symbols-outlined text-xs">expand_more</span>
+</button>
+<button class="flex h-8 shrink-0 items-center justify-center gap-x-1 rounded-full bg-primary/10 text-primary px-4 text-xs font-medium">
+                    Southern
+                    <span class="material-symbols-outlined text-xs">expand_more</span>
+</button>
+</div>
+</div>
+<!-- Collections List -->
+<main class="flex-1 overflow-y-auto px-4 py-4 space-y-4 bg-slate-50/50">
+<h3 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Priority Pickup</h3>
+<!-- Collection Card 1 -->
+<div class="bg-white rounded-xl border border-primary/10 shadow-sm overflow-hidden border-l-4 border-l-accent">
+<div class="p-4">
+<div class="flex justify-between items-start mb-3">
+<div>
+<span class="text-[10px] font-bold text-primary/60 uppercase tracking-widest">Batch ID</span>
+<h4 class="text-base font-bold text-slate-900">#B-9021</h4>
+</div>
+<span class="px-2 py-1 bg-accent/10 text-accent text-[10px] font-bold rounded-full border border-accent/20">SCHEDULED</span>
+</div>
+<div class="grid grid-cols-2 gap-4 mb-4">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary/60 text-lg">person</span>
+<div>
+<p class="text-[10px] text-slate-500 font-medium">Farmer</p>
+<p class="text-xs font-semibold text-slate-800">Chanda Mumba</p>
+</div>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary/60 text-lg">inventory_2</span>
+<div>
+<p class="text-[10px] text-slate-500 font-medium">Commodity</p>
+<p class="text-xs font-semibold text-slate-800">Maize (50.5 tons)</p>
+</div>
+</div>
+</div>
+<div class="flex items-start gap-2 bg-slate-50 p-3 rounded-lg mb-4">
+<span class="material-symbols-outlined text-primary text-lg">location_on</span>
+<div>
+<p class="text-[10px] text-slate-500 font-medium">Pickup Point</p>
+<p class="text-xs font-medium text-slate-700">Mumbwa Central Depot, Sector 4</p>
+</div>
+</div>
+<div class="flex gap-2">
+<button class="flex-1 bg-primary text-white py-2.5 rounded-lg text-sm font-bold flex items-center justify-center gap-2 shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined text-lg">local_shipping</span>
+                            Start Trip
+                        </button>
+<button class="px-4 bg-primary/5 text-primary py-2.5 rounded-lg text-sm font-bold border border-primary/10">
+                            Details
+                        </button>
+</div>
+</div>
+</div>
+<!-- Collection Card 2 -->
+<div class="bg-white rounded-xl border border-primary/10 shadow-sm overflow-hidden border-l-4 border-l-primary">
+<div class="p-4">
+<div class="flex justify-between items-start mb-3">
+<div>
+<span class="text-[10px] font-bold text-primary/60 uppercase tracking-widest">Batch ID</span>
+<h4 class="text-base font-bold text-slate-900">#B-8842</h4>
+</div>
+<span class="px-2 py-1 bg-primary/10 text-primary text-[10px] font-bold rounded-full border border-primary/20">READY</span>
+</div>
+<div class="grid grid-cols-2 gap-4 mb-4">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary/60 text-lg">person</span>
+<div>
+<p class="text-[10px] text-slate-500 font-medium">Farmer</p>
+<p class="text-xs font-semibold text-slate-800">Mutale Phiri</p>
+</div>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary/60 text-lg">inventory_2</span>
+<div>
+<p class="text-[10px] text-slate-500 font-medium">Commodity</p>
+<p class="text-xs font-semibold text-slate-800">Soy Beans (12.2 tons)</p>
+</div>
+</div>
+</div>
+<div class="flex items-start gap-2 bg-slate-50 p-3 rounded-lg mb-4">
+<span class="material-symbols-outlined text-primary text-lg">location_on</span>
+<div>
+<p class="text-[10px] text-slate-500 font-medium">Pickup Point</p>
+<p class="text-xs font-medium text-slate-700">Chibombo Farm Cluster A-12</p>
+</div>
+</div>
+<div class="flex gap-2">
+<button class="flex-1 bg-primary text-white py-2.5 rounded-lg text-sm font-bold flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-lg">local_shipping</span>
+                            Start Trip
+                        </button>
+<button class="px-4 bg-primary/5 text-primary py-2.5 rounded-lg text-sm font-bold border border-primary/10">
+                            Details
+                        </button>
+</div>
+</div>
+</div>
+<!-- Collection Card 3 (Status variation) -->
+<div class="bg-white rounded-xl border border-primary/10 shadow-sm overflow-hidden opacity-80">
+<div class="p-4">
+<div class="flex justify-between items-start mb-3">
+<div>
+<span class="text-[10px] font-bold text-primary/60 uppercase tracking-widest">Batch ID</span>
+<h4 class="text-base font-bold text-slate-900">#B-7721</h4>
+</div>
+<span class="px-2 py-1 bg-slate-100 text-slate-500 text-[10px] font-bold rounded-full border border-slate-200">PENDING</span>
+</div>
+<div class="grid grid-cols-2 gap-4 mb-4">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-slate-400 text-lg">person</span>
+<div>
+<p class="text-[10px] text-slate-500 font-medium">Farmer</p>
+<p class="text-xs font-semibold text-slate-700">James Banda</p>
+</div>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-slate-400 text-lg">inventory_2</span>
+<div>
+<p class="text-[10px] text-slate-500 font-medium">Commodity</p>
+<p class="text-xs font-semibold text-slate-700">Groundnuts (5.0 tons)</p>
+</div>
+</div>
+</div>
+<div class="flex gap-2">
+<button class="flex-1 bg-slate-200 text-slate-500 py-2.5 rounded-lg text-sm font-bold flex items-center justify-center gap-2" disabled="">
+                            Waiting for Weight Verification
+                        </button>
+</div>
+</div>
+</div>
+<div class="h-10"></div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="flex border-t border-primary/10 bg-white px-2 pb-6 pt-2 shadow-lg">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined text-2xl">dashboard</span>
+<p class="text-[10px] font-medium leading-none">Dashboard</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined text-2xl fill-icon">inventory</span>
+<p class="text-[10px] font-bold leading-none">Collections</p>
+<div class="w-1 h-1 bg-primary rounded-full mt-0.5"></div>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined text-2xl">map</span>
+<p class="text-[10px] font-medium leading-none">Map</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined text-2xl">settings</span>
+<p class="text-[10px] font-medium leading-none">Settings</p>
+</a>
+</nav>
+</div>
+</body></html>

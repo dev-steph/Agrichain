@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FISP Management - FRA Super Admin</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,FILL@0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1c5f20",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#131f14",
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Public Sans', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+<!-- Header Section -->
+<header class="sticky top-0 z-20 bg-background-light dark:bg-background-dark border-b border-primary/10">
+<div class="flex items-center p-4 justify-between">
+<div class="flex items-center gap-3">
+<div class="p-2 rounded-lg bg-primary/10 text-primary">
+<span class="material-symbols-outlined">receipt_long</span>
+</div>
+<h2 class="text-xl font-bold leading-tight tracking-tight">FISP Management</h2>
+</div>
+<div class="flex items-center gap-2">
+<button class="p-2 rounded-full hover:bg-primary/5 transition-colors">
+<span class="material-symbols-outlined text-slate-600 dark:text-slate-400">notifications</span>
+</button>
+<div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-white text-xs font-bold" data-alt="User profile avatar placeholder">
+                    SA
+                </div>
+</div>
+</div>
+<!-- Search Bar -->
+<div class="px-4 py-2">
+<label class="flex items-center bg-primary/5 dark:bg-primary/10 rounded-xl px-4 py-2 border border-primary/10 focus-within:border-primary transition-all">
+<span class="material-symbols-outlined text-primary mr-3">search</span>
+<input class="bg-transparent border-none focus:ring-0 w-full text-sm placeholder:text-slate-500" placeholder="Search by voucher code or farmer" type="text"/>
+</label>
+</div>
+<!-- Tabs -->
+<div class="flex overflow-x-auto no-scrollbar px-4 gap-6 mt-2 border-b border-primary/5">
+<a class="border-b-2 border-primary text-primary py-3 text-sm font-bold whitespace-nowrap" href="#">All</a>
+<a class="border-b-2 border-transparent text-slate-500 py-3 text-sm font-medium whitespace-nowrap hover:text-primary transition-colors" href="#">Issued</a>
+<a class="border-b-2 border-transparent text-slate-500 py-3 text-sm font-medium whitespace-nowrap hover:text-primary transition-colors" href="#">Redeemed</a>
+<a class="border-b-2 border-transparent text-slate-500 py-3 text-sm font-medium whitespace-nowrap hover:text-primary transition-colors" href="#">Expired</a>
+<a class="border-b-2 border-transparent text-slate-500 py-3 text-sm font-medium whitespace-nowrap hover:text-primary transition-colors" href="#">Flagged</a>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 p-4 pb-24 max-w-4xl mx-auto w-full">
+<!-- Summary Cards -->
+<div class="flex gap-4 mb-6">
+<div class="flex-1 bg-primary/10 dark:bg-primary/20 rounded-xl p-5 border border-primary/5">
+<p class="text-primary text-xs font-semibold uppercase tracking-wider mb-1">Total Vouchers</p>
+<p class="text-2xl font-black text-slate-900 dark:text-slate-100">15,420</p>
+</div>
+<div class="flex-1 bg-primary/10 dark:bg-primary/20 rounded-xl p-5 border border-primary/5">
+<p class="text-primary text-xs font-semibold uppercase tracking-wider mb-1">Redemption Rate</p>
+<p class="text-2xl font-black text-slate-900 dark:text-slate-100">68%</p>
+</div>
+</div>
+<!-- Voucher List Title -->
+<div class="flex items-center justify-between mb-4">
+<h3 class="font-bold text-slate-700 dark:text-slate-300">Recent Vouchers</h3>
+<button class="text-primary text-sm font-semibold flex items-center gap-1">
+                Filter <span class="material-symbols-outlined text-lg">filter_list</span>
+</button>
+</div>
+<!-- Voucher List -->
+<div class="space-y-4">
+<!-- Card 1: Redeemed -->
+<div class="bg-white dark:bg-slate-800/50 p-4 rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm">
+<div class="flex justify-between items-start mb-3">
+<div>
+<h4 class="font-bold text-lg text-slate-900 dark:text-slate-100">John Phiri</h4>
+<p class="text-xs text-slate-500 font-medium">FRA-88291</p>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-green-100 text-green-700 dark:bg-green-900/30 dark:text-green-400 text-[10px] font-bold uppercase tracking-wider border border-green-200 dark:border-green-800">REDEEMED</span>
+</div>
+<div class="grid grid-cols-2 gap-y-2 text-sm">
+<div>
+<p class="text-slate-500 text-xs">Input Type</p>
+<p class="font-semibold">Urea Fertilizer</p>
+</div>
+<div>
+<p class="text-slate-500 text-xs">Voucher Code</p>
+<p class="font-mono text-primary font-bold">VCH-9283-X</p>
+</div>
+<div class="col-span-2 flex items-center text-slate-400 text-xs mt-1">
+<span class="material-symbols-outlined text-sm mr-1">calendar_today</span>
+                        Redeemed on Oct 12, 2023
+                    </div>
+</div>
+</div>
+<!-- Card 2: Issued -->
+<div class="bg-white dark:bg-slate-800/50 p-4 rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm">
+<div class="flex justify-between items-start mb-3">
+<div>
+<h4 class="font-bold text-lg text-slate-900 dark:text-slate-100">Misozi Mwanza</h4>
+<p class="text-xs text-slate-500 font-medium">FRA-12093</p>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-blue-100 text-blue-700 dark:bg-blue-900/30 dark:text-blue-400 text-[10px] font-bold uppercase tracking-wider border border-blue-200 dark:border-blue-800">ISSUED</span>
+</div>
+<div class="grid grid-cols-2 gap-y-2 text-sm">
+<div>
+<p class="text-slate-500 text-xs">Input Type</p>
+<p class="font-semibold">Maize Seeds</p>
+</div>
+<div>
+<p class="text-slate-500 text-xs">Voucher Code</p>
+<p class="font-mono text-primary font-bold">VCH-1104-B</p>
+</div>
+<div class="col-span-2 flex items-center text-slate-400 text-xs mt-1">
+<span class="material-symbols-outlined text-sm mr-1">calendar_today</span>
+                        Issued on Oct 14, 2023
+                    </div>
+</div>
+</div>
+<!-- Card 3: Flagged -->
+<div class="bg-red-50/50 dark:bg-red-950/10 p-4 rounded-xl border border-red-200 dark:border-red-900/50 shadow-sm relative overflow-hidden">
+<div class="absolute top-0 right-0 w-1 h-full bg-red-500"></div>
+<div class="flex justify-between items-start mb-3">
+<div>
+<h4 class="font-bold text-lg text-slate-900 dark:text-slate-100">Banda Kelvin</h4>
+<p class="text-xs text-slate-500 font-medium">FRA-99011</p>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-red-100 text-red-700 dark:bg-red-900/40 dark:text-red-400 text-[10px] font-bold uppercase tracking-wider border border-red-200 dark:border-red-800">FLAGGED</span>
+</div>
+<div class="grid grid-cols-2 gap-y-2 text-sm">
+<div>
+<p class="text-slate-500 text-xs">Input Type</p>
+<p class="font-semibold">D-Compound</p>
+</div>
+<div>
+<p class="text-slate-500 text-xs">Voucher Code</p>
+<p class="font-mono text-red-600 font-bold">VCH-0042-Z</p>
+</div>
+</div>
+<div class="mt-3 p-2 bg-red-100/50 dark:bg-red-900/20 rounded-lg flex items-start gap-2 border border-red-100 dark:border-red-900/30">
+<span class="material-symbols-outlined text-red-600 text-lg">report</span>
+<p class="text-red-700 dark:text-red-400 text-xs font-medium">Alert: Multiple redemption attempts detected.</p>
+</div>
+</div>
+</div>
+</main>
+<!-- Floating Action Button -->
+<button class="fixed bottom-24 right-4 bg-primary text-white w-14 h-14 rounded-full shadow-lg shadow-primary/30 flex items-center justify-center group transition-all hover:scale-105 active:scale-95 z-40">
+<span class="material-symbols-outlined text-3xl">add</span>
+<span class="absolute right-16 bg-slate-800 text-white text-xs px-2 py-1 rounded opacity-0 group-hover:opacity-100 pointer-events-none whitespace-nowrap">Issue New Voucher</span>
+</button>
+<!-- Bottom Navigation -->
+<nav class="fixed bottom-0 left-0 right-0 bg-white dark:bg-slate-900 border-t border-primary/10 px-4 py-2 z-50">
+<div class="flex justify-between items-center max-w-lg mx-auto">
+<a class="flex flex-col items-center gap-1 p-2 text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="text-[10px] font-medium">Dashboard</span>
+</a>
+<a class="flex flex-col items-center gap-1 p-2 text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">groups</span>
+<span class="text-[10px] font-medium">Farmers</span>
+</a>
+<a class="flex flex-col items-center gap-1 p-2 text-primary" href="#">
+<span class="material-symbols-outlined font-variation-fill">receipt_long</span>
+<span class="text-[10px] font-bold">FISP</span>
+</a>
+<a class="flex flex-col items-center gap-1 p-2 text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">local_shipping</span>
+<span class="text-[10px] font-medium">Logistics</span>
+</a>
+<a class="flex flex-col items-center gap-1 p-2 text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="text-[10px] font-medium">Settings</span>
+</a>
+</div>
+</nav>
+</body></html>

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Agro-dealer Scan Voucher</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1c5f20",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#131f14",
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .scan-frame {
+            position: relative;
+            width: 280px;
+            height: 280px;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+        }
+        .scan-corner {
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            border-color: #1c5f20;
+            border-width: 4px;
+        }
+        .scan-line {
+            position: absolute;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: linear-gradient(to right, transparent, #1c5f20, transparent);
+            top: 50%;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-primary/10 px-4 py-3 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<button class="flex h-10 w-10 items-center justify-center rounded-full hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-100">arrow_back</span>
+</button>
+<div>
+<h1 class="text-sm font-bold uppercase tracking-wider text-primary">DFRA</h1>
+<p class="text-lg font-bold leading-tight">Scan Voucher</p>
+</div>
+</div>
+<button class="flex h-10 w-10 items-center justify-center rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined">info</span>
+</button>
+</header>
+<!-- Main Content Area (Viewfinder) -->
+<main class="flex-1 flex flex-col relative overflow-hidden bg-slate-900">
+<!-- Mock Camera View -->
+<div class="absolute inset-0 opacity-60">
+<img alt="Warehouse interior with sacks of grain" class="w-full h-full object-cover" data-alt="Warehouse interior with grain sacks for scanning context" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsiz5-1AvkKQhYacBzGb9UPETyJBJLJ0xmNLOTMDoc1hSbNjiF-WseAKq-fg5mqKdo-LlXl83c-ls6M6v6p9paSsFOHCFEpPDVXPzi2LkPHZxAap2WOuTxKQ42lbsjk-JYk5zU18o13098nhf9dZPEn_hyRJ7Tcy0F-oULyU8eRQc9TW5ZxUXtqGRvHesHHzYFzNn8yVHdP8NgMgs-33qf6vVjLrEpmaXRdX8gk6Z-7H_Gnqx8FthIyAumPtbs_pUiLQyPS5d65ts"/>
+</div>
+<!-- Overlay / Scrim -->
+<div class="absolute inset-0 bg-black/40 flex flex-col items-center justify-center">
+<div class="text-center mb-8 px-8">
+<h3 class="text-white text-xl font-bold mb-2">Ready to Scan</h3>
+<p class="text-white/80 text-sm">Position the voucher QR code within the frame to automatically redeem it.</p>
+</div>
+<!-- QR Viewfinder -->
+<div class="scan-frame rounded-xl overflow-hidden shadow-2xl">
+<!-- Corners -->
+<div class="scan-corner top-0 left-0 border-t-4 border-l-4 rounded-tl-lg"></div>
+<div class="scan-corner top-0 right-0 border-t-4 border-r-4 rounded-tr-lg"></div>
+<div class="scan-corner bottom-0 left-0 border-b-4 border-l-4 rounded-bl-lg"></div>
+<div class="scan-corner bottom-0 right-0 border-b-4 border-r-4 rounded-br-lg"></div>
+<!-- Scanning Line (Static representation) -->
+<div class="scan-line shadow-[0_0_15px_rgba(28,95,32,1)]"></div>
+</div>
+<!-- Controls -->
+<div class="mt-12 flex gap-8 items-center">
+<button class="flex flex-col items-center gap-2 group">
+<div class="size-14 rounded-full bg-white/10 backdrop-blur-md flex items-center justify-center border border-white/20 group-hover:bg-white/20 transition-all">
+<span class="material-symbols-outlined text-white">image</span>
+</div>
+<span class="text-white text-xs font-medium">Gallery</span>
+</button>
+<button class="flex flex-col items-center gap-2 group">
+<div class="size-16 rounded-full bg-primary flex items-center justify-center border-4 border-white/30 shadow-lg group-hover:scale-105 transition-all">
+<span class="material-symbols-outlined text-white text-3xl">qr_code_scanner</span>
+</div>
+<span class="text-white text-xs font-bold">Scanning...</span>
+</button>
+<button class="flex flex-col items-center gap-2 group">
+<div class="size-14 rounded-full bg-white/10 backdrop-blur-md flex items-center justify-center border border-white/20 group-hover:bg-white/20 transition-all">
+<span class="material-symbols-outlined text-white">flashlight_on</span>
+</div>
+<span class="text-white text-xs font-medium">Flash</span>
+</button>
+</div>
+</div>
+</main>
+<!-- Bottom Sheet: Recent Redemptions -->
+<section class="bg-background-light dark:bg-background-dark rounded-t-3xl shadow-[0_-10px_30px_rgba(0,0,0,0.1)] -mt-6 z-10 p-6">
+<div class="w-12 h-1.5 bg-slate-300 dark:bg-slate-700 rounded-full mx-auto mb-6"></div>
+<div class="flex items-center justify-between mb-4">
+<h2 class="text-lg font-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">history</span>
+                Recent Redemptions
+            </h2>
+<button class="text-primary text-sm font-semibold">View All</button>
+</div>
+<div class="space-y-3">
+<!-- Redemption Card 1 -->
+<div class="flex items-center gap-4 p-3 rounded-xl bg-primary/5 border border-primary/10">
+<div class="size-12 rounded-lg bg-primary/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">receipt_long</span>
+</div>
+<div class="flex-1">
+<h4 class="font-bold text-sm">Voucher #DF-9283</h4>
+<p class="text-xs text-slate-500 dark:text-slate-400">2 mins ago • Fertilizer</p>
+</div>
+<div class="text-right">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-bold uppercase bg-green-100 text-green-700 dark:bg-green-900/30 dark:text-green-400">
+                        Verified
+                    </span>
+<p class="text-xs font-bold mt-1">ZK 450.00</p>
+</div>
+</div>
+<!-- Redemption Card 2 -->
+<div class="flex items-center gap-4 p-3 rounded-xl bg-primary/5 border border-primary/10">
+<div class="size-12 rounded-lg bg-primary/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">eco</span>
+</div>
+<div class="flex-1">
+<h4 class="font-bold text-sm">Voucher #DF-8110</h4>
+<p class="text-xs text-slate-500 dark:text-slate-400">15 mins ago • Maize Seeds</p>
+</div>
+<div class="text-right">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-bold uppercase bg-amber-100 text-amber-700 dark:bg-amber-900/30 dark:text-amber-400">
+                        Pending
+                    </span>
+<p class="text-xs font-bold mt-1">ZK 1,200.00</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Bottom Navigation Bar -->
+<nav class="sticky bottom-0 bg-background-light dark:bg-background-dark border-t border-primary/10 px-6 py-3">
+<div class="flex justify-between items-center max-w-md mx-auto">
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">grid_view</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Dashboard</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">qr_code_scanner</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Scan</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">inventory_2</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Stock</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Profile</span>
+</a>
+</div>
+</nav>
+</body></html>

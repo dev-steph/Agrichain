@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1B5E20",
+                        "zambian-gold": "#F9A825",
+                        "background-light": "#f8fafc",
+                        "background-dark": "#0f172a",
+                    },
+                    fontFamily: {
+                        "display": ["Poppins", "sans-serif"],
+                        "sans": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "0.75rem", "xl": "1rem", "2xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<title>FRA Transporter Profile</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+    .font-sans { font-family: 'Inter', sans-serif; }
+    .font-display { font-family: 'Poppins', sans-serif; }
+  </style></head>
+<body class="bg-background-light dark:bg-background-dark font-sans text-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+<!-- Header -->
+<header class="sticky top-0 z-50 bg-white dark:bg-background-dark border-b border-slate-200 dark:border-slate-800 px-4 py-3 flex items-center justify-between">
+<button class="flex items-center justify-center p-2 hover:bg-primary/10 rounded-full transition-colors">
+<span class="material-symbols-outlined text-slate-700 dark:text-slate-300">arrow_back</span>
+</button>
+<h1 class="text-lg font-bold tracking-tight font-display">Transporter Profile</h1>
+<button class="flex items-center justify-center p-2 hover:bg-primary/10 rounded-full transition-colors">
+<span class="material-symbols-outlined text-slate-700 dark:text-slate-300">settings</span>
+</button>
+</header>
+<main class="flex-1 overflow-y-auto pb-24">
+<!-- Profile Header -->
+<div class="flex flex-col items-center py-10 px-4 bg-white dark:bg-slate-900 mb-4 shadow-sm relative overflow-hidden">
+<div class="absolute top-0 left-0 w-full h-24 bg-primary/5"></div>
+<div class="relative mb-4 mt-4">
+<div class="size-32 rounded-full border-4 border-white dark:border-slate-900 shadow-xl bg-cover bg-center overflow-hidden" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCbXjXCht2eKeCHlp6-gmA46E3SuuyaW2i13FvkyCjApGYo6HQ3sPMy2i7JgVBt-qcx7nkpapF1sKgkujEMfJtw3FJL4YCOz-9tRAPiLmjxw8YCvFAaBesYB4frQdTN4JFOpEoj9by0kj-ft_VMN7th9Y5_xSpX0VrjSgVSb_Wc2cVL3K8Ue9mLbWWOh_BcaYRBKHANo8gyJxCo9HqgchLbw4pf33kavWmMqoNk8teu8n1fmqQIBZbqSCOdDI9TpyX2uAbPE3S5y7w')">
+</div>
+<div class="absolute bottom-1 right-1 bg-white dark:bg-slate-800 rounded-full p-1 shadow-lg">
+<span class="material-symbols-outlined text-zambian-gold text-2xl fill-1">verified</span>
+</div>
+</div>
+<h2 class="text-2xl font-bold font-display text-slate-900 dark:text-white">Banda Chilufya</h2>
+<p class="text-slate-500 dark:text-slate-400 font-medium">Senior Logistics Transporter</p>
+<div class="mt-4 inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-primary/10 text-primary text-xs font-bold border border-primary/20">
+<span class="material-symbols-outlined text-sm">gpp_good</span>
+        VERIFIED FRA TRANSPORTER
+    </div>
+</div>
+<!-- Quick Stats Row -->
+<div class="grid grid-cols-3 gap-3 px-4 mb-6"><div class="bg-white dark:bg-slate-900 p-4 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-800 flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-primary/40 mb-1 text-xl">local_shipping</span>
+<span class="text-[10px] font-bold text-slate-400 dark:text-slate-500 uppercase tracking-widest">Deliveries</span>
+<span class="text-xl font-bold font-display text-slate-900 dark:text-white">124</span>
+</div>
+<div class="bg-white dark:bg-slate-900 p-4 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-800 flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-primary/40 mb-1 text-xl">weight</span>
+<span class="text-[10px] font-bold text-slate-400 dark:text-slate-500 uppercase tracking-widest">Avg Weight</span>
+<span class="text-xl font-bold font-display text-slate-900 dark:text-white">42.5T</span>
+</div>
+<div class="bg-white dark:bg-slate-900 p-4 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-800 flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-zambian-gold/40 mb-1 text-xl">star</span>
+<span class="text-[10px] font-bold text-slate-400 dark:text-slate-500 uppercase tracking-widest">Rating</span>
+<div class="flex items-center gap-0.5">
+<span class="text-xl font-bold font-display text-slate-900 dark:text-white">4.8</span>
+</div>
+</div></div>
+<!-- Logistics Summary Section -->
+<div class="px-4 mb-6"><div class="flex justify-between items-end mb-3 px-1">
+<h3 class="text-xs font-bold text-slate-500 dark:text-slate-400 uppercase tracking-widest font-display">Logistics Summary</h3>
+<div class="flex flex-col items-end">
+<span class="text-[10px] font-bold text-slate-400 uppercase">Monthly Trend</span>
+<svg class="h-4 w-16 text-primary" fill="none" viewbox="0 0 100 20">
+<path d="M0 15 L20 12 L40 16 L60 8 L80 10 L100 4" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path>
+</svg>
+</div>
+</div>
+<div class="bg-white dark:bg-slate-900 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-800 overflow-hidden divide-y divide-slate-50 dark:divide-slate-800/50">
+<div class="p-4 flex items-start gap-4">
+<div class="size-10 rounded-xl bg-primary/10 flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined">local_shipping</span>
+</div>
+<div class="flex-1">
+<p class="text-[10px] text-slate-500 dark:text-slate-400 font-bold uppercase tracking-wider">Current Vehicle</p>
+<p class="font-bold text-slate-900 dark:text-white">Toyota Hino 700 <span class="text-primary font-medium ml-1 text-sm">(AFG 4452)</span></p>
+<div class="grid grid-cols-2 gap-y-1 mt-2 border-t border-slate-50 dark:border-slate-800 pt-2">
+<div>
+<p class="text-[9px] text-slate-400 uppercase font-bold">Year / Model</p>
+<p class="text-xs font-medium text-slate-700 dark:text-slate-300">2022 / Heavy Duty</p>
+</div>
+<div>
+<p class="text-[9px] text-slate-400 uppercase font-bold">Last Service</p>
+<p class="text-xs font-medium text-slate-700 dark:text-slate-300">Oct 12, 2023</p>
+</div>
+</div>
+</div>
+</div>
+<div class="p-4 flex items-center gap-4">
+<div class="size-10 rounded-xl bg-primary/10 flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined">route</span>
+</div>
+<div>
+<p class="text-[10px] text-slate-500 dark:text-slate-400 font-bold uppercase tracking-wider">Assigned Route</p>
+<p class="font-bold text-slate-900 dark:text-white">Lusaka — Central Province</p>
+</div>
+</div>
+</div></div>
+<!-- Account Settings Section -->
+<div class="px-4 mb-8">
+<h3 class="text-sm font-bold text-slate-500 dark:text-slate-400 uppercase tracking-widest mb-3 px-1 font-display">Account Settings</h3>
+<div class="bg-white dark:bg-slate-900 rounded-xl shadow-sm border border-slate-100 dark:border-slate-800 overflow-hidden divide-y divide-slate-50 dark:divide-slate-800">
+<a class="flex items-center justify-between p-4 hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors" href="#">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-slate-400">person_edit</span>
+<span class="font-medium">Edit Profile</span>
+</div>
+<span class="material-symbols-outlined text-slate-300">chevron_right</span>
+</a>
+<a class="flex items-center justify-between p-4 hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors" href="#">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-slate-400">minor_crash</span>
+<span class="font-medium">Vehicle Details</span>
+</div>
+<span class="material-symbols-outlined text-slate-300">chevron_right</span>
+</a>
+<a class="flex items-center justify-between p-4 hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors" href="#">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-slate-400">history</span>
+<span class="font-medium">Trip History</span>
+</div>
+<span class="material-symbols-outlined text-slate-300">chevron_right</span>
+</a>
+<div class="flex items-center justify-between p-4"><div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-slate-400">sync</span>
+<span class="font-medium">Offline Sync Status</span>
+</div>
+<div class="flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 dark:bg-emerald-900/20 text-emerald-600 dark:text-emerald-400 border border-emerald-100 dark:border-emerald-800/50">
+<span class="text-[11px] font-bold uppercase">Live</span>
+<div class="size-2 rounded-full bg-emerald-500 animate-pulse"></div>
+</div></div>
+</div>
+</div>
+<!-- Logout Button -->
+<div class="px-4 mb-4">
+<button class="w-full flex items-center justify-center gap-2 py-4 rounded-2xl bg-red-50 dark:bg-red-900/10 text-red-600 dark:text-red-400 font-bold border border-red-100 dark:border-red-900/30 hover:bg-red-100 dark:hover:bg-red-900/20 transition-colors">
+<span class="material-symbols-outlined">logout</span>
+                Sign Out
+            </button>
+<p class="text-center text-slate-400 text-xs mt-6">FRA Digital Logistics v2.4.0 • Lusaka, Zambia</p>
+</div>
+</main>
+<!-- Bottom Navigation -->
+<nav class="fixed bottom-0 left-0 right-0 bg-white dark:bg-background-dark border-t border-slate-200 dark:border-slate-800 px-6 py-2 pb-6 flex justify-between items-center z-50">
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Dashboard</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">local_shipping</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">My Trips</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined fill-1">account_circle</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Profile</span>
+</a>
+</nav>
+</body></html>

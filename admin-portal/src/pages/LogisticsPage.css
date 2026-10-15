@@ -1,0 +1,138 @@
+/* src/pages/LogisticsPage.css */
+
+/* ── QR code cell ────────────────────────────────────────────────────────── */
+.logi-qr {
+  font-size: 11px;
+  background: #f1f5f9;
+  border-radius: 4px;
+  padding: 2px 6px;
+}
+
+/* ── Storage grid ────────────────────────────────────────────────────────── */
+.storage-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 18px;
+}
+
+.storage-card {
+  background: #fff;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  padding: 22px;
+  transition: box-shadow 0.2s;
+}
+.storage-card:hover { box-shadow: 0 8px 24px rgba(0,0,0,0.08); }
+.storage-alert { border-color: #fca5a5; background: #fff5f5; }
+
+.storage-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+  gap: 10px;
+}
+.storage-name  { font-size: 15px; font-weight: 700; color: #1e293b; }
+.storage-district { font-size: 12px; color: #94a3b8; margin-top: 2px; }
+.storage-badge-alert {
+  font-size: 11px;
+  font-weight: 700;
+  background: #fee2e2;
+  color: #dc2626;
+  border-radius: 20px;
+  padding: 3px 10px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.storage-bar-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+.storage-bar-bg {
+  flex: 1;
+  height: 8px;
+  background: #e2e8f0;
+  border-radius: 4px;
+  overflow: hidden;
+}
+.storage-bar-fill {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.6s ease;
+}
+.storage-pct { font-size: 13px; font-weight: 800; width: 36px; text-align: right; }
+
+.storage-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 8px;
+}
+.storage-stat {
+  background: #f8fafc;
+  border-radius: 8px;
+  padding: 10px 8px;
+  text-align: center;
+}
+.storage-stat span { display: block; font-size: 10px; color: #94a3b8; font-weight: 600; text-transform: uppercase; letter-spacing: 0.3px; margin-bottom: 3px; }
+.storage-stat strong { font-size: 13px; color: #1e293b; font-weight: 700; }
+
+/* ── QR Tracking timeline ────────────────────────────────────────────────── */
+.track-result {
+  background: #fff;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  overflow: hidden;
+}
+.track-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 20px 24px;
+  border-bottom: 1px solid #e2e8f0;
+  background: #f8fafc;
+  gap: 12px;
+}
+.track-qr { font-size: 18px; font-weight: 800; color: #1e293b; font-family: ui-monospace, Consolas, monospace; }
+.track-farmer { font-size: 13px; color: #64748b; margin-top: 3px; }
+
+.track-timeline {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+.track-empty { text-align: center; color: #94a3b8; font-size: 14px; padding: 24px 0; }
+
+.track-step {
+  display: flex;
+  gap: 16px;
+  position: relative;
+  padding-bottom: 24px;
+}
+.track-step:last-child { padding-bottom: 0; }
+.track-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #16a34a;
+  border: 2px solid #fff;
+  box-shadow: 0 0 0 2px #16a34a;
+  flex-shrink: 0;
+  margin-top: 4px;
+  z-index: 1;
+}
+.track-line {
+  position: absolute;
+  left: 6px;
+  top: 18px;
+  bottom: 0;
+  width: 2px;
+  background: #e2e8f0;
+}
+.track-content { flex: 1; }
+.track-type { font-size: 13px; font-weight: 700; color: #1e293b; text-transform: uppercase; letter-spacing: 0.5px; }
+.track-detail { font-size: 13px; color: #475569; margin-top: 2px; }
+.track-time { font-size: 12px; color: #94a3b8; margin-top: 3px; }

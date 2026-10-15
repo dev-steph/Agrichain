@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Super Admin Profile - FRA Zambia</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1b5e20",
+                        "accent": "#f9a825",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#131f14",
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Public Sans', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .active-nav .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen pb-24">
+<!-- Header -->
+<header class="sticky top-0 z-50 bg-background-light dark:bg-background-dark border-b border-primary/10 px-4 py-3 flex items-center justify-between">
+<button class="flex items-center justify-center p-2 rounded-full hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-primary">arrow_back</span>
+</button>
+<h1 class="text-lg font-bold text-primary dark:text-accent tracking-tight uppercase">Admin Profile</h1>
+<button class="flex items-center justify-center p-2 rounded-full hover:bg-red-50 text-red-600 transition-colors">
+<span class="material-symbols-outlined">logout</span>
+</button>
+</header>
+<main class="max-w-md mx-auto">
+<!-- Profile Summary -->
+<section class="p-6 flex flex-col items-center text-center">
+<div class="relative mb-4">
+<div class="w-32 h-32 rounded-full border-4 border-accent p-1">
+<div class="w-full h-full rounded-full bg-center bg-cover" data-alt="Official portrait of Director Mwamba Kapwepwe" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBYdXWQPxV8E3mHV_AiRWXoLB50emqpD2_M_uz55uYoKNCMe9-gO8NJx6tBiGUtG7iS-YR9dgcCq1RKMjh_yOR8wQXt-C1s3rYpSYkaoOAvdnN4FkUGhgIuF9c6Ol-yRFbszgixtW64DGWendcgQS3UAXlh8o6SufEUlHw44alVxLHQSTwiNckZT5JdnVYkcLjbF1KtCkm7LkdLyezYJwjK6ekKGc4R5yRCbWaDhA--2IMeQ9uy905dhY05c1g2UdfFac3soUFLwgs')"></div>
+</div>
+<div class="absolute bottom-1 right-1 bg-accent text-white rounded-full p-1 border-2 border-background-light">
+<span class="material-symbols-outlined text-sm leading-none block">verified</span>
+</div>
+</div>
+<h2 class="text-2xl font-bold text-slate-900 dark:text-slate-100">Director Mwamba Kapwepwe</h2>
+<p class="text-primary font-semibold text-sm">Super Admin - Head of Digital Transformation</p>
+<div class="mt-2 inline-flex items-center gap-1 px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-bold uppercase tracking-wider">
+<span class="material-symbols-outlined text-xs">shield_person</span>
+                Official Verified Account
+            </div>
+</section>
+<!-- System Stats -->
+<section class="px-4 grid grid-cols-3 gap-3 mb-8">
+<div class="bg-white dark:bg-slate-800 p-3 rounded-xl border border-primary/5 shadow-sm">
+<p class="text-[10px] uppercase font-bold text-slate-500 mb-1">Last Login</p>
+<p class="text-sm font-bold text-primary">2 mins ago</p>
+</div>
+<div class="bg-white dark:bg-slate-800 p-3 rounded-xl border border-primary/5 shadow-sm">
+<p class="text-[10px] uppercase font-bold text-slate-500 mb-1">Sessions</p>
+<p class="text-sm font-bold text-primary">3 Active</p>
+</div>
+<div class="bg-white dark:bg-slate-800 p-3 rounded-xl border border-primary/5 shadow-sm">
+<p class="text-[10px] uppercase font-bold text-slate-500 mb-1">Security</p>
+<div class="flex items-center gap-1">
+<span class="text-sm font-bold text-green-600">Secure</span>
+</div>
+</div>
+</section>
+<!-- Settings Groups -->
+<div class="space-y-6 px-4">
+<!-- Account Settings -->
+<div>
+<h3 class="text-xs font-bold text-slate-400 uppercase tracking-widest px-2 mb-3">Account Settings</h3>
+<div class="bg-white dark:bg-slate-800 rounded-2xl overflow-hidden border border-primary/5 shadow-sm">
+<button class="w-full flex items-center justify-between p-4 hover:bg-slate-50 transition-colors border-b border-slate-100">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">manage_accounts</span>
+<span class="font-medium">Edit Profile</span>
+</div>
+<span class="material-symbols-outlined text-slate-300">chevron_right</span>
+</button>
+<button class="w-full flex items-center justify-between p-4 hover:bg-slate-50 transition-colors border-b border-slate-100">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">lock</span>
+<span class="font-medium">Change Password</span>
+</div>
+<span class="material-symbols-outlined text-slate-300">chevron_right</span>
+</button>
+<button class="w-full flex items-center justify-between p-4 hover:bg-slate-50 transition-colors">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">verified_user</span>
+<span class="font-medium">Two-Factor Authentication</span>
+</div>
+<span class="text-xs font-bold text-green-600 bg-green-50 px-2 py-1 rounded">ON</span>
+</button>
+</div>
+</div>
+<!-- Administrative Controls -->
+<div>
+<h3 class="text-xs font-bold text-slate-400 uppercase tracking-widest px-2 mb-3">Administrative Controls</h3>
+<div class="bg-white dark:bg-slate-800 rounded-2xl overflow-hidden border border-primary/5 shadow-sm">
+<button class="w-full flex items-center justify-between p-4 hover:bg-slate-50 transition-colors border-b border-slate-100">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">group</span>
+<span class="font-medium">User Management</span>
+</div>
+<span class="material-symbols-outlined text-slate-300">chevron_right</span>
+</button>
+<button class="w-full flex items-center justify-between p-4 hover:bg-slate-50 transition-colors border-b border-slate-100">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">rule</span>
+<span class="font-medium">Role Permissions</span>
+</div>
+<span class="material-symbols-outlined text-slate-300">chevron_right</span>
+</button>
+<button class="w-full flex items-center justify-between p-4 hover:bg-slate-50 transition-colors">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">receipt_long</span>
+<span class="font-medium">System Audit Logs</span>
+</div>
+<span class="material-symbols-outlined text-slate-300">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Preferences -->
+<div>
+<h3 class="text-xs font-bold text-slate-400 uppercase tracking-widest px-2 mb-3">Preferences</h3>
+<div class="bg-white dark:bg-slate-800 rounded-2xl overflow-hidden border border-primary/5 shadow-sm">
+<button class="w-full flex items-center justify-between p-4 border-b border-slate-100">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">language</span>
+<span class="font-medium">Language</span>
+</div>
+<span class="text-sm text-slate-500">English (ZM)</span>
+</button>
+<button class="w-full flex items-center justify-between p-4 border-b border-slate-100">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">dark_mode</span>
+<span class="font-medium">Dark Mode</span>
+</div>
+<div class="w-10 h-5 bg-slate-200 rounded-full relative">
+<div class="absolute left-1 top-1 w-3 h-3 bg-white rounded-full"></div>
+</div>
+</button>
+<button class="w-full flex items-center justify-between p-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">notifications_active</span>
+<span class="font-medium">Push Notifications</span>
+</div>
+<div class="w-10 h-5 bg-primary rounded-full relative">
+<div class="absolute right-1 top-1 w-3 h-3 bg-white rounded-full"></div>
+</div>
+</button>
+</div>
+</div>
+<!-- Support & Legal -->
+<div>
+<h3 class="text-xs font-bold text-slate-400 uppercase tracking-widest px-2 mb-3">Support &amp; Legal</h3>
+<div class="bg-white dark:bg-slate-800 rounded-2xl overflow-hidden border border-primary/5 shadow-sm">
+<button class="w-full flex items-center justify-between p-4 border-b border-slate-100">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">help_center</span>
+<span class="font-medium">Help Center</span>
+</div>
+<span class="material-symbols-outlined text-slate-300">open_in_new</span>
+</button>
+<button class="w-full flex items-center justify-between p-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">policy</span>
+<span class="font-medium">Privacy Policy</span>
+</div>
+</button>
+</div>
+<p class="text-center text-[10px] text-slate-400 mt-4">FRA System Version 2.4.0-release.zm</p>
+</div>
+<!-- Final Logout -->
+<div class="pt-4 pb-8">
+<button class="w-full py-4 border-2 border-primary/20 text-primary font-bold rounded-xl flex items-center justify-center gap-2 hover:bg-primary/5 transition-colors">
+<span class="material-symbols-outlined">logout</span>
+                    SIGN OUT FROM ALL DEVICES
+                </button>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation -->
+<nav class="fixed bottom-0 left-0 right-0 bg-white dark:bg-slate-900 border-t border-slate-100 dark:border-slate-800 px-6 py-2 flex justify-between items-center z-50">
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="text-[10px] font-bold">DASHBOARD</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">analytics</span>
+<span class="text-[10px] font-bold">REPORTS</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">agriculture</span>
+<span class="text-[10px] font-bold">FARMERS</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary active-nav" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-bold">PROFILE</span>
+</a>
+</nav>
+</body></html>

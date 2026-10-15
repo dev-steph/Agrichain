@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Farmer Registration - Step 2</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1c5f20",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#131f14",
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+<!-- Navigation Header -->
+<nav class="bg-white dark:bg-slate-900 border-b border-primary/10 px-6 py-4">
+<div class="max-w-4xl mx-auto flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 bg-primary rounded flex items-center justify-center">
+<span class="material-icons text-white text-sm">agriculture</span>
+</div>
+<span class="font-bold text-lg tracking-tight text-primary">AgriRegister</span>
+</div>
+<div class="text-sm font-medium text-slate-500">
+                Draft Saved: 12:45 PM
+            </div>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="flex-grow py-12 px-6">
+<div class="max-w-2xl mx-auto">
+<!-- Progress Bar -->
+<div class="mb-10">
+<div class="flex items-center justify-between mb-4">
+<span class="text-xs font-semibold uppercase tracking-wider text-primary">Step 2 of 3: Farm Details</span>
+<span class="text-xs font-semibold text-slate-500">66% Complete</span>
+</div>
+<div class="w-full bg-primary/10 h-2 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-2/3 transition-all duration-500"></div>
+</div>
+</div>
+<!-- Form Container -->
+<div class="bg-white dark:bg-slate-900 p-8 rounded-xl shadow-sm border border-primary/5">
+<div class="mb-8">
+<h1 class="text-2xl font-bold mb-2">Farm Information</h1>
+<p class="text-slate-500 text-sm">Provide details about your agricultural land and crops for better resource allocation.</p>
+</div>
+<form class="space-y-6">
+<!-- Farm Size -->
+<div class="space-y-2">
+<label class="block text-sm font-medium text-slate-700 dark:text-slate-300" for="farm-size">Farm Size (Hectares)</label>
+<div class="relative">
+<input class="w-full px-4 py-3 bg-background-light dark:bg-slate-800 border-none rounded-lg focus:ring-2 focus:ring-primary text-slate-900 dark:text-slate-100" id="farm-size" name="farm-size" placeholder="0.0" required="" step="0.1" type="number"/>
+<div class="absolute inset-y-0 right-0 flex items-center pr-4 pointer-events-none text-slate-400 text-sm">
+                                ha
+                            </div>
+</div>
+</div>
+<!-- Primary Crop Selection -->
+<div class="space-y-2">
+<label class="block text-sm font-medium text-slate-700 dark:text-slate-300" for="primary-crop">Primary Crop</label>
+<select class="w-full px-4 py-3 bg-background-light dark:bg-slate-800 border-none rounded-lg focus:ring-2 focus:ring-primary text-slate-900 dark:text-slate-100 appearance-none" id="primary-crop" name="primary-crop">
+<option value="">Select your main crop</option>
+<option value="maize">Maize (Corn)</option>
+<option value="wheat">Wheat</option>
+<option value="rice">Rice</option>
+<option value="soybeans">Soybeans</option>
+<option value="potatoes">Potatoes</option>
+</select>
+</div>
+<!-- Secondary Crops Multi-select Representation -->
+<div class="space-y-2">
+<label class="block text-sm font-medium text-slate-700 dark:text-slate-300">Secondary Crops (Select all that apply)</label>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-3">
+<label class="flex items-center p-3 rounded-lg border border-primary/10 bg-background-light dark:bg-slate-800 cursor-pointer hover:bg-primary/5 transition-colors">
+<input class="rounded text-primary focus:ring-primary mr-3" type="checkbox"/>
+<span class="text-sm">Legumes</span>
+</label>
+<label class="flex items-center p-3 rounded-lg border border-primary/10 bg-background-light dark:bg-slate-800 cursor-pointer hover:bg-primary/5 transition-colors">
+<input class="rounded text-primary focus:ring-primary mr-3" type="checkbox"/>
+<span class="text-sm">Fruits</span>
+</label>
+<label class="flex items-center p-3 rounded-lg border border-primary/10 bg-background-light dark:bg-slate-800 cursor-pointer hover:bg-primary/5 transition-colors">
+<input class="rounded text-primary focus:ring-primary mr-3" type="checkbox"/>
+<span class="text-sm">Vegetables</span>
+</label>
+<label class="flex items-center p-3 rounded-lg border border-primary/10 bg-background-light dark:bg-slate-800 cursor-pointer hover:bg-primary/5 transition-colors">
+<input class="rounded text-primary focus:ring-primary mr-3" type="checkbox"/>
+<span class="text-sm">Coffee</span>
+</label>
+<label class="flex items-center p-3 rounded-lg border border-primary/10 bg-background-light dark:bg-slate-800 cursor-pointer hover:bg-primary/5 transition-colors">
+<input class="rounded text-primary focus:ring-primary mr-3" type="checkbox"/>
+<span class="text-sm">Sugarcane</span>
+</label>
+<label class="flex items-center p-3 rounded-lg border border-primary/10 bg-background-light dark:bg-slate-800 cursor-pointer hover:bg-primary/5 transition-colors">
+<input class="rounded text-primary focus:ring-primary mr-3" type="checkbox"/>
+<span class="text-sm">Other</span>
+</label>
+</div>
+</div>
+<!-- GPS Location Capture Section -->
+<div class="space-y-3 pt-4 border-t border-primary/10">
+<div class="flex items-center justify-between">
+<label class="block text-sm font-medium text-slate-700 dark:text-slate-300">Farm GPS Location</label>
+<button class="flex items-center gap-1.5 px-3 py-1.5 bg-primary text-white rounded-lg text-sm font-medium hover:bg-primary/90" type="button">
+<span class="material-icons text-[18px]">my_location</span>
+                                Capture Current GPS
+                            </button>
+</div>
+<!-- Map Preview Representation -->
+<div class="relative w-full h-48 rounded-xl overflow-hidden border border-primary/20 bg-primary/5">
+<img alt="Farm Map Preview" class="w-full h-full object-cover opacity-80 grayscale-[0.3]" data-alt="Overhead satellite view of agricultural farmland" data-location="Rural Area" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAq0yFjoKLCf8KK97P9JwVDwY52LRoruhF54ByyLOWKqpS59vIAlC0u-RyKzcqVIIBUCJC54SfUtjBTBY4F5jh5AUchcoRjpMUm4xXU094atCF2MYzmqdqyCAKJoZo8Txy2SbRi0HnYarfFnC_mhwvGpAV7KKROOof64LQ2ZfewTGisv-4ClJ59PME0Zr2bN5_H5jsywBU1nCaBhQj9p2-I_sNqutc6OSPQgSJRnRhBPffo1W-FIBKlBK5Y55Wi9uVNxZ6Z0vqXnbY"/>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="bg-primary/80 p-2 rounded-full shadow-lg">
+<span class="material-icons text-white">location_on</span>
+</div>
+</div>
+<div class="absolute bottom-2 right-2 bg-white/90 dark:bg-slate-900/90 px-2 py-1 rounded text-[10px] text-slate-500 border border-primary/10">
+                                © OpenStreetMap contributors
+                            </div>
+</div>
+<p class="text-[11px] text-slate-400 italic">Latitude: -1.2921° | Longitude: 36.8219°</p>
+</div>
+<!-- Navigation Buttons -->
+<div class="flex items-center justify-between pt-8">
+<button class="px-6 py-3 border-2 border-primary/20 text-primary font-semibold rounded-lg hover:bg-primary/5 transition-colors flex items-center gap-2" type="button">
+<span class="material-icons text-sm">arrow_back</span>
+                            Back
+                        </button>
+<button class="px-8 py-3 bg-primary text-white font-semibold rounded-lg hover:shadow-lg hover:shadow-primary/20 transition-all flex items-center gap-2" type="submit">
+                            Next Step
+                            <span class="material-icons text-sm">arrow_forward</span>
+</button>
+</div>
+</form>
+</div>
+<p class="text-center mt-8 text-slate-400 text-xs">
+                Your data is securely stored and protected. Page 2 of 3.
+            </p>
+</div>
+</main>
+<!-- Footer -->
+<footer class="py-6 px-6 border-t border-primary/10 mt-auto bg-white/50 dark:bg-black/20">
+<div class="max-w-4xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-slate-500">
+<div>© 2024 Agriculture Department. All rights reserved.</div>
+<div class="flex gap-6">
+<a class="hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-primary transition-colors" href="#">Terms of Service</a>
+<a class="hover:text-primary transition-colors" href="#">Contact Support</a>
+</div>
+</div>
+</footer>
+</body></html>
