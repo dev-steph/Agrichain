@@ -6,41 +6,14 @@
 
 ## Table of Contents
 
-- [System Architecture](#system-architecture)
 - [Key Capabilities by Role](#key-capabilities-by-role)
 - [Tech Stack](#tech-stack)
-- [Repository Structure](#repository-structure)
 - [Prerequisites](#prerequisites)
 - [Setup & Configuration](#setup--configuration)
 - [Running Locally](#running-locally)
 - [Building the Android APK (Connected to Local PC Backend)](#building-the-android-apk-connected-to-local-pc-backend)
 - [API Overview](#api-overview)
 - [Demo Credentials](#demo-credentials)
-
----
-
-## System Architecture
-
-```text
-┌──────────────────────────┐        ┌──────────────────────────┐
-│   Flutter Application    │        │    React Admin Portal    │
-│ Android / Web / Windows  │        │       Vite (Port 5173)   │
-└────────────┬─────────────┘        └────────────┬─────────────┘
-             │ HTTPS / HTTP REST (JSON)          │
-             └──────────────────┬────────────────┘
-                                ▼
-                  ┌──────────────────────────┐
-                  │  Node.js / Express API   │
-                  │       (Port 3001)        │
-                  └─────────────┬────────────┘
-                                │
-                 ┌──────────────┴──────────────┐
-                 ▼                             ▼
-      ┌────────────────────┐        ┌────────────────────┐
-      │   Firebase Auth    │        │  Cloud Firestore   │
-      │ (Identity Toolkit) │        │  (Admin SDK Cert)  │
-      └────────────────────┘        └────────────────────┘
-```
 
 ---
 
@@ -72,43 +45,6 @@
 | **Admin Web Portal** | React 19, Vite 8, `react-router-dom`, `axios`, `chart.js`, `react-chartjs-2`, `qrcode.react`, `firebase` |
 | **Backend REST API** | Node.js, Express 4, `firebase-admin`, `express-validator`, `qrcode`, `helmet`, `cors`, `morgan`, `dotenv`, `uuid` |
 | **Auth & Database** | Firebase Authentication (Identity Toolkit REST + Admin SDK) & Cloud Firestore |
-
----
-
-## Repository Structure
-
-```text
-AgriChain/
-├── backend/                     # Express REST API (port 3001)
-│   ├── src/
-│   │   ├── index.js             # Express server bootstrap & route mounting
-│   │   ├── firebase.js          # Firebase Admin SDK & Firestore helpers
-│   │   ├── middleware/          # Auth token verification & RBAC middleware
-│   │   └── routes/              # auth, farmers, fisp, logistics, payments, analytics, users
-│   ├── scripts/
-│   │   └── seed-demo-data.js    # Seeds demo FISP cycle, storage depots & market prices
-│   ├── .env.example             # Environment variable template
-│   └── package.json
-├── admin-portal/                # React + Vite Admin Console (port 5173)
-│   ├── src/
-│   │   ├── components/          # Layout shell, ProtectedRoute, AgroChainLogo
-│   │   ├── context/             # AuthContext
-│   │   ├── pages/               # Dashboard, Farmers, FISP, Logistics, Payments, Analytics, Users, Login
-│   │   ├── services/            # Axios client & domain API services
-│   │   └── utils/exportCsv.js   # RFC 4180 CSV export helper
-│   ├── CREDENTIALS.md           # Portal test credentials reference
-│   └── package.json
-├── lib/                         # Flutter Application
-│   ├── config/api_config.dart   # API_BASE compile-time / default configuration
-│   ├── data/user_store.dart     # Auth state & role-to-route mapping
-│   ├── routes/app_router.dart   # GoRouter navigation routes
-│   ├── screens/                 # auth, farmer, agent, dealer, transporter, admin screens
-│   ├── services/                # api_client, auth_api, agro_api
-│   ├── theme/app_theme.dart     # Material theme tokens
-│   └── widgets/                 # app_scaffold, farmer_picker, stat_card, status_chip
-├── android/                     # Android project (usesCleartextTraffic & INTERNET enabled)
-└── pubspec.yaml                 # Flutter dependencies
-```
 
 ---
 
